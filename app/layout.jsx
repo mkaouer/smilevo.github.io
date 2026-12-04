@@ -11,7 +11,13 @@ export const metadata = {
     template: '%s · SMILE Research Group',
   },
   description: site.description,
-  icons: { icon: '/images/favicon.ico' },
+  icons: {
+    icon: [
+      { url: '/images/logo.svg', type: 'image/svg+xml' },
+      { url: '/images/icon-512.png', sizes: '512x512', type: 'image/png' },
+      { url: '/images/favicon.ico', sizes: 'any' },
+    apple: '/images/apple-touch-icon.png',
+  },
 };
 const GA_ID = 'G-LLNHS5DT91';
 export default function RootLayout({ children }) {
