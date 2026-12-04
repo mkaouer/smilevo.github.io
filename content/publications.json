@@ -69,7 +69,8 @@
       "few-shot prompting"
     ],
     "image": "/resources/thumbnails/sambaturu-2026-enhancing.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/sambaturu-2026-enhancing.pdf"
   },
   {
     "id": "sghaier-2026-backportcheck",
@@ -125,7 +126,8 @@
       "performance regression",
       "agentic AI",
       "change impact analysis"
-    ]
+    ],
+    "pdf": "/resources/pubpdfs/boussema-2026-ampsrd.pdf"
   },
   {
     "id": "masmoudi-2026-preliminary",
@@ -624,7 +626,8 @@
       "DistilRoBERTa",
       "text similarity",
       "bug report classification"
-    ]
+    ],
+    "pdf": "/resources/pubpdfs/ghadhab-2025-automated.pdf"
   },
   {
     "id": "alomar-2025-chatgpt",
@@ -1612,7 +1615,8 @@
       "co-occurrence probability",
       "Java library",
       "software evolution"
-    ]
+    ],
+    "pdf": "/resources/pubpdfs/deshpande-2024-thirdparty.pdf"
   },
   {
     "id": "bessghaier-2024-what",
@@ -1678,7 +1682,8 @@
       "Stack Overflow"
     ],
     "image": "/resources/thumbnails/shoaibi-2023-software.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/shoaibi-2023-software.pdf"
   },
   {
     "id": "ouni-2023-empirical",
@@ -2759,7 +2764,8 @@
       "random oversampling"
     ],
     "image": "/resources/thumbnails/alshoaibi-2022-learning.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/alshoaibi-2022-learning.pdf"
   },
   {
     "id": "daaji-2022-multicriteria",
@@ -2871,7 +2877,8 @@
       "binary classification"
     ],
     "image": "/resources/thumbnails/aljedaani-2022-identification.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/aljedaani-2022-identification.pdf"
   },
   {
     "id": "alexandre-2022-identification",
@@ -3501,7 +3508,8 @@
       "Java projects"
     ],
     "image": "/resources/thumbnails/sagar-2021-comparing.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/sagar-2021-comparing.pdf"
   },
   {
     "id": "almarimi-2021-csdetector",
@@ -3680,7 +3688,8 @@
       "TF-IDF features"
     ],
     "image": "/resources/thumbnails/aljedaani-2021-learning.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/aljedaani-2021-learning.pdf"
   },
   {
     "id": "almhana-2021-method",
@@ -4454,7 +4463,8 @@
       "user experience",
       "quality attributes",
       "user profiles"
-    ]
+    ],
+    "pdf": "/resources/pubpdfs/soui-2020-assessing.pdf"
   },
   {
     "id": "soui-2020-bankruptcy",
@@ -5260,7 +5270,8 @@
       "learning to rank"
     ],
     "image": "/resources/thumbnails/safdari-2019-learning.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/safdari-2019-learning.pdf"
   },
   {
     "id": "alrubaye-2019-migrationminer",
@@ -5353,7 +5364,8 @@
       "unit testing",
       "JUnit",
       "code smells"
-    ]
+    ],
+    "pdf": "/resources/pubpdfs/peruma-2019-distribution.pdf"
   },
   {
     "id": "alomar-2019-impact",
