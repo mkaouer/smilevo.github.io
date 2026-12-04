@@ -16,6 +16,7 @@ export const metadata = {
       { url: '/images/logo.svg', type: 'image/svg+xml' },
       { url: '/images/icon-512.png', sizes: '512x512', type: 'image/png' },
       { url: '/images/favicon.ico', sizes: 'any' },
+    ],
     apple: '/images/apple-touch-icon.png',
   },
 };
