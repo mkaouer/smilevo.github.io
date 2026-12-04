@@ -153,9 +153,9 @@ export default function HeroNetwork() {
             y2="0"
             gradientUnits="userSpaceOnUse"
           >
-            <stop offset="0%" stopColor="#0f5ba9" />
-            <stop offset="50%" stopColor="#5b3895" />
-            <stop offset="100%" stopColor="#b4227a" />
+            <stop offset="0%" stopColor="#00274c" />
+            <stop offset="50%" stopColor="#1d4f8f" />
+            <stop offset="100%" stopColor="#e0a800" />
           </linearGradient>
         </defs>
         <g strokeLinecap="round" stroke={`url(#${gradientId})`}>
