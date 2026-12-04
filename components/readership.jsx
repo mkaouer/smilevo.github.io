@@ -36,6 +36,14 @@ export default function Readership() {
           <dt>Downloads, last 30 days</dt>
           <dd>{fmt(r.last30Days.downloads)}</dd>
         </div>
+        <div>
+          <dt>Page views, last 30 days</dt>
+          <dd>{fmt(r.last30Days.pageViews)}</dd>
+        </div>
+        <div>
+          <dt>Countries and regions, last 30 days</dt>
+          <dd>{fmt(r.last30Days.countries)}</dd>
+        </div>
       </dl>
       <div className="readership-lists">
         <div>
