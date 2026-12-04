@@ -1,0 +1,59 @@
+{
+  "source": "RIT Digital Commons repository",
+  "asOf": "2026-12-04",
+  "since": "2020-08-26",
+  "allTime": {
+    "downloads": 11066,
+    "pageViews": 1743,
+    "countries": 165
+  },
+  "last30Days": {
+    "downloads": 312,
+    "pageViews": 79,
+    "countries": 48
+  },
+  "topPapers": [
+    {
+      "id": "alizadeh-2020-interactive",
+      "downloads": 1020
+    },
+    {
+      "id": "alomar-2022-code",
+      "downloads": 875
+    },
+    {
+      "id": "alomar-2022-documentation",
+      "downloads": 783
+    },
+    {
+      "id": "aljedaani-2023-state",
+      "downloads": 761
+    },
+    {
+      "id": "soui-2020-assessing",
+      "downloads": 690
+    }
+  ],
+  "topCountries": [
+    {
+      "name": "United States",
+      "downloads": 3640
+    },
+    {
+      "name": "Brazil",
+      "downloads": 905
+    },
+    {
+      "name": "China",
+      "downloads": 809
+    },
+    {
+      "name": "Singapore",
+      "downloads": 467
+    },
+    {
+      "name": "India",
+      "downloads": 362
+    }
+  ]
+}
