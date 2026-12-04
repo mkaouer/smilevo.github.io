@@ -69,7 +69,9 @@
       "few-shot prompting"
     ],
     "image": "/resources/thumbnails/sambaturu-2026-enhancing.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/sambaturu-2026-enhancing.pdf",
+    "rightsNotice": "This work is licensed under a Creative Commons Attribution 4.0 International License. © 2026 Copyright held by the owner/author(s)."
   },
   {
     "id": "sghaier-2026-backportcheck",
@@ -125,7 +127,8 @@
       "performance regression",
       "agentic AI",
       "change impact analysis"
-    ]
+    ],
+    "pdf": "/resources/pubpdfs/boussema-2026-ampsrd.pdf"
   },
   {
     "id": "masmoudi-2026-preliminary",
@@ -260,7 +263,8 @@
     "image": "/resources/thumbnails/khalifa-2026-explainable.jpg",
     "imageSource": "paper",
     "pdf": "/resources/pubpdfs/khalifa-2026-explainable.pdf",
-    "imageCaption": "Sketch of the proposed KG-RAG framework."
+    "imageCaption": "Sketch of the proposed KG-RAG framework.",
+    "rightsNotice": "© 2026 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "draoui-2026-data",
@@ -624,7 +628,8 @@
       "DistilRoBERTa",
       "text similarity",
       "bug report classification"
-    ]
+    ],
+    "pdf": "/resources/pubpdfs/ghadhab-2025-automated.pdf"
   },
   {
     "id": "alomar-2025-chatgpt",
@@ -1612,7 +1617,8 @@
       "co-occurrence probability",
       "Java library",
       "software evolution"
-    ]
+    ],
+    "pdf": "/resources/pubpdfs/deshpande-2024-thirdparty.pdf"
   },
   {
     "id": "bessghaier-2024-what",
@@ -1678,7 +1684,9 @@
       "Stack Overflow"
     ],
     "image": "/resources/thumbnails/shoaibi-2023-software.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/shoaibi-2023-software.pdf",
+    "rightsNotice": "© 2023 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "ouni-2023-empirical",
@@ -2759,7 +2767,8 @@
       "random oversampling"
     ],
     "image": "/resources/thumbnails/alshoaibi-2022-learning.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/alshoaibi-2022-learning.pdf"
   },
   {
     "id": "daaji-2022-multicriteria",
@@ -2871,7 +2880,8 @@
       "binary classification"
     ],
     "image": "/resources/thumbnails/aljedaani-2022-identification.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/aljedaani-2022-identification.pdf"
   },
   {
     "id": "alexandre-2022-identification",
@@ -3289,7 +3299,8 @@
       "open-source apps",
       "software evolution"
     ],
-    "imageSource": "paper"
+    "imageSource": "paper",
+    "rightsNotice": "© 2021 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "newman-2021-ensemble",
@@ -3331,7 +3342,8 @@
       "class names",
       "posse"
     ],
-    "imageSource": "paper"
+    "imageSource": "paper",
+    "rightsNotice": "© 2021 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "lyu-2021-experimental",
@@ -3400,7 +3412,8 @@
       "OpenStack",
       "software sustainability"
     ],
-    "imageSource": "paper"
+    "imageSource": "paper",
+    "rightsNotice": "© 2021 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "ghadhab-2021-augmenting",
@@ -3501,7 +3514,9 @@
       "Java projects"
     ],
     "image": "/resources/thumbnails/sagar-2021-comparing.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/sagar-2021-comparing.pdf",
+    "rightsNotice": "© 2021 by the authors. Open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license."
   },
   {
     "id": "almarimi-2021-csdetector",
@@ -3680,7 +3695,9 @@
       "TF-IDF features"
     ],
     "image": "/resources/thumbnails/aljedaani-2021-learning.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/aljedaani-2021-learning.pdf",
+    "rightsNotice": "© 2021 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "almhana-2021-method",
@@ -4069,7 +4086,8 @@
       "industrial software development",
       "Xerox"
     ],
-    "imageSource": "paper"
+    "imageSource": "paper",
+    "rightsNotice": "© 2021 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "ouni-2021-search",
@@ -4207,7 +4225,8 @@
     "image": "/resources/thumbnails/peruma-2021-grammar.jpg",
     "imageSource": "paper",
     "imageCaption": "Overview of our experiment design.",
-    "pdf": "/resources/pubpdfs/peruma-2021-grammar.pdf"
+    "pdf": "/resources/pubpdfs/peruma-2021-grammar.pdf",
+    "rightsNotice": "© 2021 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "chouchen-2021-whoreview",
@@ -4454,7 +4473,8 @@
       "user experience",
       "quality attributes",
       "user profiles"
-    ]
+    ],
+    "pdf": "/resources/pubpdfs/soui-2020-assessing.pdf"
   },
   {
     "id": "soui-2020-bankruptcy",
@@ -5128,7 +5148,8 @@
       "code smells",
       "quality attributes"
     ],
-    "imageSource": "paper"
+    "imageSource": "paper",
+    "rightsNotice": "© 2019 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "alrubaye-2019-comparison",
@@ -5191,7 +5212,8 @@
     ],
     "image": "/resources/thumbnails/peruma-2019-contextualizing.jpg",
     "imageSource": "generated",
-    "pdf": "/resources/pubpdfs/peruma-2019-contextualizing.pdf"
+    "pdf": "/resources/pubpdfs/peruma-2019-contextualizing.pdf",
+    "rightsNotice": "© 2019 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "alomar-2019-design",
@@ -5260,7 +5282,9 @@
       "learning to rank"
     ],
     "image": "/resources/thumbnails/safdari-2019-learning.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/safdari-2019-learning.pdf",
+    "rightsNotice": "Copyright 2019 Society of Photo-Optical Instrumentation Engineers. This paper was published in Big Data: Learning, Analytics, and Applications and is made available as an electronic reprint (preprint) with permission of SPIE. One print or electronic copy may be made for personal use only. Systematic reproduction and distribution, duplication of any material in this paper for a fee or for commercial purposes, or modification of the content of the paper are prohibited."
   },
   {
     "id": "alrubaye-2019-migrationminer",
@@ -5292,7 +5316,8 @@
       "open source projects",
       "software maintenance"
     ],
-    "imageSource": "paper"
+    "imageSource": "paper",
+    "rightsNotice": "© 2019 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "gharbi-2019-classification",
@@ -5353,7 +5378,8 @@
       "unit testing",
       "JUnit",
       "code smells"
-    ]
+    ],
+    "pdf": "/resources/pubpdfs/peruma-2019-distribution.pdf"
   },
   {
     "id": "alomar-2019-impact",
@@ -5389,7 +5415,8 @@
       "commit messages",
       "quality model"
     ],
-    "imageSource": "paper"
+    "imageSource": "paper",
+    "rightsNotice": "© 2019 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "alrubaye-2019-use",
@@ -5422,7 +5449,8 @@
       "information retrieval",
       "open source software"
     ],
-    "imageSource": "paper"
+    "imageSource": "paper",
+    "rightsNotice": "© 2019 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "alshoaibi-2019-price",
@@ -5697,7 +5725,8 @@
       "Android application testing",
       "security vulnerabilities"
     ],
-    "imageSource": "paper"
+    "imageSource": "paper",
+    "rightsNotice": "© 2017 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "chester-2017-m",
@@ -5730,7 +5759,8 @@
       "mobile app privacy",
       "mobile security"
     ],
-    "imageSource": "paper"
+    "imageSource": "paper",
+    "rightsNotice": "© 2017 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "shoenberger-2017-use",
@@ -5793,7 +5823,8 @@
       "source code analysis",
       "Android application"
     ],
-    "imageSource": "paper"
+    "imageSource": "paper",
+    "rightsNotice": "© 2017 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "soui-2017-plain",
@@ -5858,7 +5889,8 @@
       "API library",
       "industrial software"
     ],
-    "imageSource": "paper"
+    "imageSource": "paper",
+    "rightsNotice": "© 2017 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "krutz-2017-added",
@@ -5892,7 +5924,8 @@
       "mobile application security",
       "version control repositories"
     ],
-    "imageSource": "paper"
+    "imageSource": "paper",
+    "rightsNotice": "© 2017 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "mkaouer-2016-interactive",
@@ -6248,6 +6281,7 @@
       "software design quality",
       "software correctness"
     ],
-    "imageSource": "paper"
+    "imageSource": "paper",
+    "rightsNotice": "© 2013 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   }
 ]
