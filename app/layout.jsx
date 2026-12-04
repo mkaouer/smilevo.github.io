@@ -43,6 +43,7 @@ gtag('js',new Date());gtag('config','${GA_ID}');`}
         </a>
         <aside className="sidebar">
           <Link href="/" className="lab-brand" aria-label="SMILE Research Group home">
+            <img className="brand-logo" src="/images/logo.svg" alt="" width="44" height="44" />
             <span className="brand-caption">
               SMILE
               <br />
