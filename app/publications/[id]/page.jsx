@@ -73,6 +73,15 @@ export default async function Publication({ params }) {
           {safeUrl(p.code) && <a href={safeUrl(p.code)}>Code</a>}
           {safeUrl(p.url) && <a href={safeUrl(p.url)}>Website</a>}
         </div>
+        {p.pdf?.startsWith('/resources/') && (
+          <p className="rights-note">
+            {p.rightsNotice ||
+              "Author's version, shared under the publisher's self-archiving policy. The final version is at the DOI."}
+            {p.rightsNotice && !/Creative Commons/.test(p.rightsNotice) && (
+              <> Author's version. The final version is at the DOI above.</>
+            )}
+          </p>
+        )}
         {bareDoi && !/^10\.48550\//.test(bareDoi) && (
           <>
             <span
