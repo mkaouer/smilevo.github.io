@@ -1,7 +1,7 @@
 # SMILE Research Group website
 
 Website of the Software Maintenance and Intelligent Evolution (SMILE) Research Group at the
-University of Michigan-Flint, <https://mkaouer.net>.
+University of Michigan, <https://mkaouer.net>.
 
 Built with Next.js (static export) and plain CSS. All content lives in JSON files under `content/`
 (see `docs/CONTENT_MODEL.md`); images and PDFs live under `public/`.
