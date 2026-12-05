@@ -1648,3 +1648,60 @@ h2 + .news-item {
 .brand-logo + .brand-caption {
   margin-top: 12px;
 }
+
+/* Event photo carousel */
+.photo-carousel {
+  position: relative;
+  max-width: 760px;
+  margin-top: 16px;
+}
+.photo-slide img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+.photo-arrow {
+  position: absolute;
+  top: calc(50% - 38px);
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(0 39 76 / 65%);
+  color: #fff;
+  font-size: 32px;
+  line-height: 1;
+  cursor: pointer;
+}
+.photo-arrow:hover {
+  background: var(--blue);
+}
+.photo-prev {
+  left: 10px;
+}
+.photo-next {
+  right: 10px;
+}
+.photo-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+.photo-dots button {
+  width: 36px;
+  height: 6px;
+  padding: 0;
+  border: 0;
+  background: rgb(0 39 76 / 25%);
+  cursor: pointer;
+}
+.photo-dots button[aria-current='true'] {
+  background: var(--blue);
+}
+.photo-arrow:focus-visible,
+.photo-dots button:focus-visible {
+  outline: 2px solid var(--maize);
+  outline-offset: 2px;
+}
