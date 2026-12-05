@@ -28,6 +28,41 @@
     "type": "Invited talk"
   },
   {
+    "id": "2024-icsme-distinguished-paper",
+    "title": "ICSME 2024: presenting and receiving the Distinguished Paper Award",
+    "date": "2024-10-11",
+    "location": "IEEE International Conference on Software Maintenance and Evolution (ICSME), Flagstaff, Arizona",
+    "type": "Conference presentation",
+    "summary": "Mohamed Wiem Mkaouer and Anthony Peruma presented \"On the Rationale and Use of Assertion Messages in Test Code: Insights from Software Practitioners\" and received the IEEE Computer Society TCSE Distinguished Paper Award.",
+    "photos": [
+      {
+        "src": "/resources/events/icsme-2024/1-award-ceremony.jpg",
+        "alt": "Anthony Peruma and Mohamed Wiem Mkaouer holding their IEEE Computer Society TCSE Distinguished Paper Award certificates on stage at ICSME 2024, with the award slide behind them.",
+        "width": 1800,
+        "height": 1350
+      },
+      {
+        "src": "/resources/events/icsme-2024/2-conclusion-slide.jpg",
+        "alt": "Mohamed Wiem Mkaouer at the podium presenting the conclusion slide of the assertion messages paper at ICSME 2024.",
+        "width": 1800,
+        "height": 810
+      },
+      {
+        "src": "/resources/events/icsme-2024/3-session-room.jpg",
+        "alt": "The paper presentation room at ICSME 2024 in Flagstaff, with attendees listening to the talk.",
+        "width": 1800,
+        "height": 810
+      },
+      {
+        "src": "/resources/events/icsme-2024/4-audience.jpg",
+        "alt": "Attendees watching the presentation at ICSME 2024 from the side of the room.",
+        "width": 1800,
+        "height": 810
+      }
+    ],
+    "publicationId": "peruma-2024-rationale"
+  },
+  {
     "id": "2024-software-quality-llms",
     "title": "Cultivating Software Quality Improvement in the Classroom: An Experience with LLMs",
     "date": "2024",
