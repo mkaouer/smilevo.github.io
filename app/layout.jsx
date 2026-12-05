@@ -24,7 +24,7 @@ const GA_ID = 'G-LLNHS5DT91';
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>
+      <body suppressHydrationWarning>
         {process.env.NODE_ENV === 'production' && (
           <>
             <Script
