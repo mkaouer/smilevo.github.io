@@ -1648,3 +1648,41 @@ h2 + .news-item {
 .brand-logo + .brand-caption {
   margin-top: 12px;
 }
+
+/* Home hero group photo */
+.home-page > .hero {
+  gap: var(--space-xl, 40px);
+}
+.hero-copy {
+  flex: 1 1 auto;
+}
+.hero-photo {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 min(36%, 380px);
+  margin: 0;
+}
+.hero-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 4px solid #fff;
+  border-radius: 6px;
+  box-shadow: 0 6px 24px rgb(0 39 76 / 18%);
+}
+.hero-photo figcaption {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--muted);
+  text-shadow: none;
+}
+@media (max-width: 900px) {
+  .home-page > .hero {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .hero-photo {
+    flex-basis: auto;
+    max-width: 420px;
+  }
+}

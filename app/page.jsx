@@ -26,6 +26,16 @@ export default function Home() {
             <ReactMarkdown>{pageContent.home}</ReactMarkdown>
           </div>
         </div>
+        <figure className="hero-photo">
+          <img
+            src="/images/group-photo.jpg"
+            width="570"
+            height="465"
+            alt="Members of the SMILE Research Group posing together indoors"
+            fetchPriority="high"
+          />
+          <figcaption>The SMILE group at RIT</figcaption>
+        </figure>
         <HeroNetwork />
       </header>
       <section className="people-callout" id="team">
