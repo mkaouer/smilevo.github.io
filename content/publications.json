@@ -578,6 +578,8 @@
   },
   {
     "id": "draoui-2025-analyzing",
+    "pdf": "/resources/pubpdfs/draoui-2025-analyzing.pdf",
+    "rightsNotice": "© 2025 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.",
     "title": "Analyzing Vulnerability Overestimation in the Maven Ecosystem",
     "authors": "Taha Draoui and Faten Jebari and Chawki Ben Slimen and Munjaap Uppal and Mohamed Wiem Mkaouer",
     "authorNames": [
