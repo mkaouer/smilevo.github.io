@@ -1732,6 +1732,8 @@
   },
   {
     "id": "ouni-2023-empirical",
+    "pdf": "/resources/pubpdfs/ouni-2023-empirical.pdf",
+    "rightsNotice": "© 2023 Copyright held by the owner/author(s).",
     "title": "An Empirical Study on Continuous Integration Trends, Topics and Challenges in Stack Overflow",
     "authors": "Ali Ouni and Islem Saidani and Eman Abdullah AlOmar and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -2119,6 +2121,8 @@
   },
   {
     "id": "palonis-2023-largescale",
+    "pdf": "/resources/pubpdfs/palonis-2023-largescale.pdf",
+    "rightsNotice": "© 2023 Copyright held by the owner/author(s).",
     "title": "Large-Scale Anonymized Text-based Disability Discourse Dataset",
     "authors": "Brandon Palonis and Samantha Jane Dobesh and Selah Bellscheidt and Mohamed Wiem Mkaouer and Yudong Liu and Yasmine N. Elglaly",
     "authorNames": [
