@@ -12,6 +12,7 @@ export default function PhotoCarousel({ photos, label }) {
       role="region"
       aria-roledescription="carousel"
       aria-label={label}
+      tabIndex={0}
       onKeyDown={(event) => {
         if (event.key === 'ArrowLeft') go(index - 1);
         if (event.key === 'ArrowRight') go(index + 1);

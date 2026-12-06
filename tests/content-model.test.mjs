@@ -106,6 +106,35 @@ test('awards and news accept years without inventing dates; review dates stay ex
   data.awards[0].reviewedOn = '2025';
   assert.match(validateContent(data).join(), /reviewedOn/);
 });
+test('event photos and paper links are validated', () => {
+  const base = (extra) => {
+    const data = fixture();
+    data.events = [{ id: 'ev', title: 'Event', date: '2024', ...extra }];
+    return data;
+  };
+  const photo = { src: '/a.jpg', alt: 'A photo', width: 10, height: 10 };
+  assert.deepEqual(
+    validateContent(base({ photos: [photo] }), () => true),
+    [],
+  );
+  assert.match(validateContent(base({ publicationId: 'nope' })).join(), /unknown publicationId/);
+  assert.match(
+    validateContent(base({ photos: [{ ...photo, src: undefined }] }), () => true).join(),
+    /needs a src/,
+  );
+  assert.match(
+    validateContent(base({ photos: [photo] }), () => false).join(),
+    /missing or invalid asset/,
+  );
+  assert.match(
+    validateContent(base({ photos: [{ ...photo, alt: '' }] }), () => true).join(),
+    /ev\.photos\[0\]\.alt/,
+  );
+  assert.match(
+    validateContent(base({ photos: [{ ...photo, width: 1.5 }] }), () => true).join(),
+    /integer width and height/,
+  );
+});
 test('paper highlights use award dates, deduplicate papers and ignore individual honors', () => {
   const papers = [
     { id: 'old', title: 'Old', year: 2021, highlight: true },
