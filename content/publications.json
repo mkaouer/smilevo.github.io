@@ -2306,7 +2306,8 @@
       "screen readers"
     ],
     "image": "/resources/thumbnails/aljedaani-2023-state.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/aljedaani-2023-state.pdf"
   },
   {
     "id": "begoug-2023-what",
@@ -4409,7 +4410,9 @@
       "developer feedback"
     ],
     "image": "/resources/thumbnails/alizadeh-2020-interactive.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/alizadeh-2020-interactive.pdf",
+    "rightsNotice": "© 2018 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "chouchen-2020-androlib",
@@ -5178,7 +5181,8 @@
     ],
     "image": "/resources/thumbnails/alrubaye-2019-comparison.jpg",
     "imageSource": "paper",
-    "imageCaption": "Hybrid-based PencilCode Overview."
+    "imageCaption": "Hybrid-based PencilCode Overview.",
+    "pdf": "/resources/pubpdfs/alrubaye-2019-comparison.pdf"
   },
   {
     "id": "peruma-2019-contextualizing",
@@ -5597,7 +5601,8 @@
       "code editing"
     ],
     "image": "/resources/thumbnails/newman-2018-study.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/newman-2018-study.pdf"
   },
   {
     "id": "peruma-2018-empirical",
