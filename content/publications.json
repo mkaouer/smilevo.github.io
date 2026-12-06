@@ -1008,6 +1008,8 @@
   },
   {
     "id": "aljedaani-2024-accessible",
+    "pdf": "/resources/pubpdfs/aljedaani-2024-accessible.pdf",
+    "rightsNotice": "© 2024 Copyright held by the owner/author(s).",
     "title": "Accessible Gaming Through Better Captions: A Study on Captions Preferences and Inclusivity of Deaf and Hard-of-Hearing Players",
     "authors": "Wajdi Aljedaani and Marcelo M. Eler and Lorene E. Keeland and Hamed Jalali and Khaled Al-Raddah and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -1038,6 +1040,8 @@
   },
   {
     "id": "deo-2024-analyzing",
+    "pdf": "/resources/pubpdfs/deo-2024-analyzing.pdf",
+    "rightsNotice": "© 2024 Copyright held by the owner/author(s).",
     "title": "Analyzing Developer-ChatGPT Conversations for Software Refactoring: An Exploratory Study",
     "authors": "Soham Deo and Divya Hinge and Omkar Sandip Chavan and Yaxuan Olivia Wang and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -1255,6 +1259,8 @@
   },
   {
     "id": "begoug-2024-finegrained",
+    "pdf": "/resources/pubpdfs/begoug-2024-finegrained.pdf",
+    "rightsNotice": "© 2024 Copyright held by the owner/author(s).",
     "title": "Fine-Grained Just-In-Time Defect Prediction at the Block Level in Infrastructure-as-Code (IaC)",
     "authors": "Mahi Begoug and Moataz Chouchen and Ali Ouni and Eman Abdullah AlOmar and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -1291,6 +1297,8 @@
   },
   {
     "id": "aljedaani-2024-from",
+    "pdf": "/resources/pubpdfs/aljedaani-2024-from.pdf",
+    "rightsNotice": "© 2024 Copyright held by the owner/author(s).",
     "title": "From Boring to Boarding: Transforming Refactoring Education with Game-Based Learning",
     "authors": "Wajdi Aljedaani and Anwar Ghammam and Mohamed Wiem Mkaouer and Marouane Kessentini",
     "authorNames": [
@@ -1364,6 +1372,8 @@
   },
   {
     "id": "chouchen-2024-how",
+    "pdf": "/resources/pubpdfs/chouchen-2024-how.pdf",
+    "rightsNotice": "© 2024 Copyright held by the owner/author(s).",
     "title": "How Do Software Developers Use ChatGPT? An Exploratory Study on GitHub Pull Requests",
     "authors": "Moataz Chouchen and Narjes Bessghaier and Mahi Begoug and Ali Ouni and Eman Abdullah AlOmar and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -1475,6 +1485,8 @@
   },
   {
     "id": "chouchen-2024-multicr",
+    "pdf": "/resources/pubpdfs/chouchen-2024-multicr.pdf",
+    "rightsNotice": "© 2024 Copyright held by the owner/author(s).",
     "title": "MULTICR: Predicting Merged and Abandoned Code Changes in Modern Code Review Using Multi-Objective Search",
     "authors": "Moataz Chouchen and Ali Ouni and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -1650,6 +1662,8 @@
   },
   {
     "id": "bessghaier-2024-what",
+    "pdf": "/resources/pubpdfs/bessghaier-2024-what.pdf",
+    "rightsNotice": "© 2023 Copyright held by the owner/author(s). Publication rights licensed to ACM.",
     "title": "What Constitutes the Deployment and Runtime Configuration System? An Empirical Study on OpenStack Projects",
     "authors": "Narjes Bessghaier and Mohammed Sayagh and Ali Ouni and Mohamed Wiem Mkaouer",
     "authorNames": [
