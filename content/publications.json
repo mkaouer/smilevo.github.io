@@ -1110,7 +1110,8 @@
       "semantic similarity",
       "cosine similarity",
       "Jaccard similarity"
-    ]
+    ],
+    "pdf": "/resources/pubpdfs/mrad-2024-assessing.pdf"
   },
   {
     "id": "alomar-2024-automating",
