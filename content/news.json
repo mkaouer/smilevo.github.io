@@ -1,5 +1,50 @@
 [
   {
+    "id": "26-12-05-phd-students-2027",
+    "date": "2026-12-05",
+    "headline": "**Welcome, new PhD students.** Aymen Masmoudi and Belhassen Khefacha will join the group as PhD students in January 2027."
+  },
+  {
+    "id": "26-09-01-professor",
+    "date": "2026",
+    "headline": "**Promotion to Professor.** Mohamed Wiem Mkaouer is now a Professor of Computer Science at the University of Michigan-Flint."
+  },
+  {
+    "id": "26-09-01-fse-leakage",
+    "date": "2026",
+    "headline": "**Data leakage in ML notebooks.** Two new papers from the group: one in Information and Software Technology and one at ESEC/FSE 2026 (Proceedings of the ACM on Software Engineering)."
+  },
+  {
+    "id": "26-09-01-backportcheck",
+    "date": "2026",
+    "headline": "**BackportCheck tool demo.** \"BackportCheck: An Open-Source Tool to Support Backport Decisions in Large Software Ecosystems\" at ESEC/FSE 2026 Companion."
+  },
+  {
+    "id": "26-09-01-aseai",
+    "date": "2026",
+    "headline": "**ASEAI 2026.** Mohamed co-chairs the African Fall School on Software Engineering and AI and gives a talk on data leakage detection in ML workflows."
+  },
+  {
+    "id": "26-07-01-nsf-drift",
+    "date": "2026",
+    "headline": "**New NSF award.** \"SHF: Small: Towards a Unified Approach for DevOps Configuration Drift Detection\" ($600,000, PI) begins in July 2026."
+  },
+  {
+    "id": "26-06-01-anticopypaster",
+    "date": "2026",
+    "headline": "**AntiCopyPaster 3.0 in TOSEM.** \"AntiCopyPaster 3.0: Just-in-Time Clone Refactoring\" appears in ACM Transactions on Software Engineering and Methodology."
+  },
+  {
+    "id": "25-04-01-icpc-honorable-mention",
+    "date": "2025",
+    "headline": "**Honorable Mention at ICPC 2025** for \"SCALAR: A Part-of-speech Tagger for Identifiers\"."
+  },
+  {
+    "id": "24-10-01-best-papers",
+    "date": "2024",
+    "headline": "**Best Paper awards** at ICSME 2024 and SIGCSE 2024."
+  },
+  {
     "id": "22-10-14-ase-2022",
     "date": "2022-10-14",
     "headline": "**ASE 2022 Organizing Committee.** Many thanks to ASE Conferences organizing committee for all the hard work to manage this hybrid event. #ASE2022"
