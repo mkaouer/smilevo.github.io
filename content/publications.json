@@ -1892,6 +1892,8 @@
   },
   {
     "id": "messaoud-2023-duplicate",
+    "pdf": "/resources/pubpdfs/messaoud-2023-duplicate.pdf",
+    "rightsNotice": "© 2023 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.",
     "title": "Duplicate Bug Report Detection Using an Attention-Based Neural Language Model",
     "authors": "Montassar Ben Messaoud and Asma Miladi and Ilyes Jenhani and Mohamed Wiem Mkaouer and Lobna Ghadhab",
     "authorNames": [
