@@ -2044,6 +2044,8 @@
   },
   {
     "id": "alhindi-2023-issuelabeler",
+    "pdf": "/resources/pubpdfs/alhindi-2023-issuelabeler.pdf",
+    "rightsNotice": "Anonymized submission version; author names are hidden.",
     "title": "Issue-Labeler: an ALBERT-based Jira Plugin for Issue Classification",
     "authors": "Waleed Alhindi and Abdulrahman Aleid and Ilyes Jenhani and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -2345,6 +2347,8 @@
   },
   {
     "id": "begoug-2023-what",
+    "pdf": "/resources/pubpdfs/begoug-2023-what.pdf",
+    "rightsNotice": "© 2023 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.",
     "title": "What Do Infrastructure-as-Code Practitioners Discuss: An Empirical Study on Stack Overflow",
     "authors": "Mahi Begoug and Narjes Bessghaier and Ali Ouni and Eman Abdullah AlOmar and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -5676,6 +5680,8 @@
   },
   {
     "id": "alrubaye-2018-automating",
+    "pdf": "/resources/pubpdfs/alrubaye-2018-automating.pdf",
+    "rightsNotice": "Anonymized submission of the extended journal version (ACM TOSEM); author names are hidden.",
     "title": "Automating the detection of third-party Java library migration at the function level.",
     "authors": "Hussein Alrubaye and Mohamed Wiem Mkaouer",
     "authorNames": [
