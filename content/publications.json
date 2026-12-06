@@ -195,7 +195,9 @@
       "semantic search"
     ],
     "image": "/resources/thumbnails/abdelhafidh-2026-personalizing.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/abdelhafidh-2026-personalizing.pdf",
+    "rightsNotice": "© 2026 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "alomar-2026-anticopypaster",
@@ -331,7 +333,9 @@
       "large language models",
       "code embeddings",
       "multimodal embeddings"
-    ]
+    ],
+    "pdf": "/resources/pubpdfs/venkatakrishnan-2026-libshift.pdf",
+    "rightsNotice": "Preprint submitted to Elsevier."
   },
   {
     "id": "mrad-2026-effectiveness",
@@ -532,7 +536,9 @@
     "description": "Loss of key personnel has always been a risk for research software projects. Key members of the team may have to step away due to illness or burnout, to care for a family member, from a loss of financial support, or because their career is going in a new direction. Today, though, political and financial changes are putting large numbers of researchers out of work simultaneously, potentially leaving large amounts of research software abandoned. This article presents ten tips to help researchers ensure that the software they have built will continue to be usable after they have left their present job -- whether in the course of voluntary career moves or researcher mobility, but particularly in cases of involuntary departure due to political or institutional changes.",
     "arxivId": "2505.06484",
     "image": "/resources/thumbnails/littauer-2025-quick.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/littauer-2025-quick.pdf",
+    "rightsNotice": "Preprint of the authors' manuscript."
   },
   {
     "id": "bouaziz-2025-empirical",
@@ -1236,7 +1242,8 @@
       "access barriers"
     ],
     "image": "/resources/thumbnails/aljedaani-2024-empirical.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/aljedaani-2024-empirical.pdf"
   },
   {
     "id": "begoug-2024-finegrained",
@@ -1343,7 +1350,9 @@
       "browser extension"
     ],
     "image": "/resources/thumbnails/khelifi-2024-gitrev.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/khelifi-2024-gitrev.pdf",
+    "rightsNotice": "© 2024 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "chouchen-2024-how",
