@@ -766,7 +766,9 @@
       "Claude"
     ],
     "image": "/resources/thumbnails/hnich-2025-from.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/hnich-2025-from.pdf",
+    "rightsNotice": "This is an Accepted Manuscript of an article published by Taylor & Francis in Journal of Decision Systems on 4 March 2025, available online: https://doi.org/10.1080/12460125.2024.2438610."
   },
   {
     "id": "thiombiano-2025-moxe",
