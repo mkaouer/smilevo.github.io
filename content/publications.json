@@ -4410,6 +4410,8 @@
   },
   {
     "id": "peruma-2020-exploratory",
+    "pdf": "/resources/pubpdfs/peruma-2020-exploratory.pdf",
+    "rightsNotice": "© 2020 Copyright held by the owner/author(s).",
     "title": "An exploratory study on the refactoring of unit test files in android applications",
     "authors": "Anthony Peruma and Christian D Newman and Mohamed Wiem Mkaouer and Ali Ouni and Fabio Palomba",
     "authorNames": [
