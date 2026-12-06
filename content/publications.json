@@ -195,10 +195,14 @@
       "semantic search"
     ],
     "image": "/resources/thumbnails/abdelhafidh-2026-personalizing.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/abdelhafidh-2026-personalizing.pdf",
+    "rightsNotice": "© 2026 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "alomar-2026-anticopypaster",
+    "pdf": "/resources/pubpdfs/alomar-2026-anticopypaster.pdf",
+    "rightsNotice": "© 2026 Copyright held by the owner/author(s).",
     "title": "AntiCopyPaster 3.0: Just-in-Time Clone Refactoring",
     "authors": "Eman Abdullah AlOmar and Jacob Ashkenas and Robert Feliciano and Matthew Angelakos and Dimitrios Haralamppopoulos and Xing Qian and Mohamed Wiem Mkaouer and Ali Ouni",
     "authorNames": [
@@ -331,7 +335,9 @@
       "large language models",
       "code embeddings",
       "multimodal embeddings"
-    ]
+    ],
+    "pdf": "/resources/pubpdfs/venkatakrishnan-2026-libshift.pdf",
+    "rightsNotice": "Preprint submitted to Elsevier."
   },
   {
     "id": "mrad-2026-effectiveness",
@@ -430,6 +436,8 @@
   },
   {
     "id": "messaoud-2026-hierarchical",
+    "pdf": "/resources/pubpdfs/messaoud-2026-hierarchical.pdf",
+    "rightsNotice": "Preprint of the authors' manuscript. An earlier draft than the published version.",
     "title": "Hierarchical multi-label classification for concrete defects: An industrial case study at Vermeg",
     "authors": "Montassar Ben Messaoud and Ahmed Nour and Ilyes Ben Khalifa and Mohamed Tounsi and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -461,6 +469,8 @@
   },
   {
     "id": "alanqari-2025-assessing",
+    "pdf": "/resources/pubpdfs/alanqari-2025-assessing.pdf",
+    "rightsNotice": "© 2025 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.",
     "title": "Assessing Refactoring in Education: A Systematic Literature Review on Evaluation, Goals, and Impact",
     "authors": "Sarah Alanqari and Mohamed Wiem Mkaouer and Christian D. Newman",
     "authorNames": [
@@ -532,7 +542,9 @@
     "description": "Loss of key personnel has always been a risk for research software projects. Key members of the team may have to step away due to illness or burnout, to care for a family member, from a loss of financial support, or because their career is going in a new direction. Today, though, political and financial changes are putting large numbers of researchers out of work simultaneously, potentially leaving large amounts of research software abandoned. This article presents ten tips to help researchers ensure that the software they have built will continue to be usable after they have left their present job -- whether in the course of voluntary career moves or researcher mobility, but particularly in cases of involuntary departure due to political or institutional changes.",
     "arxivId": "2505.06484",
     "image": "/resources/thumbnails/littauer-2025-quick.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/littauer-2025-quick.pdf",
+    "rightsNotice": "Preprint of the authors' manuscript."
   },
   {
     "id": "bouaziz-2025-empirical",
@@ -572,6 +584,8 @@
   },
   {
     "id": "draoui-2025-analyzing",
+    "pdf": "/resources/pubpdfs/draoui-2025-analyzing.pdf",
+    "rightsNotice": "© 2025 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.",
     "title": "Analyzing Vulnerability Overestimation in the Maven Ecosystem",
     "authors": "Taha Draoui and Faten Jebari and Chawki Ben Slimen and Munjaap Uppal and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -1236,7 +1250,8 @@
       "access barriers"
     ],
     "image": "/resources/thumbnails/aljedaani-2024-empirical.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/aljedaani-2024-empirical.pdf"
   },
   {
     "id": "begoug-2024-finegrained",
@@ -1343,7 +1358,9 @@
       "browser extension"
     ],
     "image": "/resources/thumbnails/khelifi-2024-gitrev.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/khelifi-2024-gitrev.pdf",
+    "rightsNotice": "© 2024 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "chouchen-2024-how",
@@ -1493,6 +1510,8 @@
   },
   {
     "id": "bessghaier-2024-prevalence",
+    "pdf": "/resources/pubpdfs/bessghaier-2024-prevalence.pdf",
+    "rightsNotice": "© 2024 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.",
     "title": "On the Prevalence, Co-occurrence, and Impact of Infrastructure-as-Code Smells",
     "authors": "Narjes Bessghaier and Mahi Begoug and Chemseddine Mebarki and Ali Ouni and Mohammed Sayagh and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -1873,6 +1892,8 @@
   },
   {
     "id": "messaoud-2023-duplicate",
+    "pdf": "/resources/pubpdfs/messaoud-2023-duplicate.pdf",
+    "rightsNotice": "© 2023 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.",
     "title": "Duplicate Bug Report Detection Using an Attention-Based Neural Language Model",
     "authors": "Montassar Ben Messaoud and Asma Miladi and Ilyes Jenhani and Mohamed Wiem Mkaouer and Lobna Ghadhab",
     "authorNames": [
@@ -3113,6 +3134,8 @@
   },
   {
     "id": "aljedaani-2022-sentiment",
+    "pdf": "/resources/pubpdfs/aljedaani-2022-sentiment.pdf",
+    "rightsNotice": "Preprint submitted to Elsevier. An earlier draft than the published version.",
     "title": "Sentiment analysis on Twitter data integrating TextBlob and deep learning models: The case of US airline industry",
     "authors": "Wajdi Aljedaani and Furqan Rustam and Mohamed Wiem Mkaouer and Abdullatif Ghallab and Vaibhav Rupapara and Patrick Bernard Washington and Ernesto Lee and Imran Ashraf",
     "authorNames": [
