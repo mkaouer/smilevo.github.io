@@ -201,6 +201,8 @@
   },
   {
     "id": "alomar-2026-anticopypaster",
+    "pdf": "/resources/pubpdfs/alomar-2026-anticopypaster.pdf",
+    "rightsNotice": "© 2026 Copyright held by the owner/author(s).",
     "title": "AntiCopyPaster 3.0: Just-in-Time Clone Refactoring",
     "authors": "Eman Abdullah AlOmar and Jacob Ashkenas and Robert Feliciano and Matthew Angelakos and Dimitrios Haralamppopoulos and Xing Qian and Mohamed Wiem Mkaouer and Ali Ouni",
     "authorNames": [
@@ -434,6 +436,8 @@
   },
   {
     "id": "messaoud-2026-hierarchical",
+    "pdf": "/resources/pubpdfs/messaoud-2026-hierarchical.pdf",
+    "rightsNotice": "Preprint of the authors' manuscript. An earlier draft than the published version.",
     "title": "Hierarchical multi-label classification for concrete defects: An industrial case study at Vermeg",
     "authors": "Montassar Ben Messaoud and Ahmed Nour and Ilyes Ben Khalifa and Mohamed Tounsi and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -465,6 +469,8 @@
   },
   {
     "id": "alanqari-2025-assessing",
+    "pdf": "/resources/pubpdfs/alanqari-2025-assessing.pdf",
+    "rightsNotice": "© 2025 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.",
     "title": "Assessing Refactoring in Education: A Systematic Literature Review on Evaluation, Goals, and Impact",
     "authors": "Sarah Alanqari and Mohamed Wiem Mkaouer and Christian D. Newman",
     "authorNames": [
@@ -1504,6 +1510,8 @@
   },
   {
     "id": "bessghaier-2024-prevalence",
+    "pdf": "/resources/pubpdfs/bessghaier-2024-prevalence.pdf",
+    "rightsNotice": "© 2024 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.",
     "title": "On the Prevalence, Co-occurrence, and Impact of Infrastructure-as-Code Smells",
     "authors": "Narjes Bessghaier and Mahi Begoug and Chemseddine Mebarki and Ali Ouni and Mohammed Sayagh and Mohamed Wiem Mkaouer",
     "authorNames": [
