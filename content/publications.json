@@ -99,7 +99,9 @@
     "keywords": [
       "open source software",
       "dependency management"
-    ]
+    ],
+    "pdf": "/resources/pubpdfs/sghaier-2026-backportcheck.pdf",
+    "rightsNotice": "© 2026 Copyright held by the owner/author(s)."
   },
   {
     "id": "boussema-2026-ampsrd",
@@ -564,7 +566,9 @@
       "containerization"
     ],
     "image": "/resources/thumbnails/bouaziz-2025-empirical.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/bouaziz-2025-empirical.pdf",
+    "rightsNotice": "© 2025 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "draoui-2025-analyzing",
@@ -954,7 +958,9 @@
       "test case quality"
     ],
     "image": "/resources/thumbnails/gurramkonda-2025-vrtestsniffer.jpg",
-    "imageSource": "generated"
+    "imageSource": "generated",
+    "pdf": "/resources/pubpdfs/gurramkonda-2025-vrtestsniffer.pdf",
+    "rightsNotice": "© 2025 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works."
   },
   {
     "id": "alomar-2024-can",
