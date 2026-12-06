@@ -134,6 +134,8 @@
   },
   {
     "id": "masmoudi-2026-preliminary",
+    "pdf": "/resources/pubpdfs/masmoudi-2026-preliminary.pdf",
+    "rightsNotice": "© 2026 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.",
     "title": "A Preliminary Study on How AI Coding Agents Describe Refactoring Activities",
     "authors": "Aymen Masmoudi and Belhassen Khefacha and Andrew Haralambous and Eman Abdullah AlOmar and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -341,6 +343,8 @@
   },
   {
     "id": "mrad-2026-effectiveness",
+    "pdf": "/resources/pubpdfs/mrad-2026-effectiveness.pdf",
+    "rightsNotice": "Preprint submitted to Elsevier.",
     "title": "On the Effectiveness of Large Language Models in Predicting New Method Names after Code Modifications",
     "authors": "Ali Ben Mrad and Abdoul Majid O. Thiombiano and Mohamed Wiem Mkaouer and Brahim Hnich",
     "authorNames": [
