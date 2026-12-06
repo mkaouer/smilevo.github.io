@@ -1704,6 +1704,7 @@ h2 + .news-item {
 .photo-dots button:focus-visible {
   outline: 2px solid var(--maize);
   outline-offset: 2px;
+}
 
 /* Home hero group photo */
 .home-page > .hero {
