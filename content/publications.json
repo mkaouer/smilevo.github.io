@@ -3132,6 +3132,8 @@
   },
   {
     "id": "aljedaani-2022-sentiment",
+    "pdf": "/resources/pubpdfs/aljedaani-2022-sentiment.pdf",
+    "rightsNotice": "Preprint submitted to Elsevier. An earlier draft than the published version.",
     "title": "Sentiment analysis on Twitter data integrating TextBlob and deep learning models: The case of US airline industry",
     "authors": "Wajdi Aljedaani and Furqan Rustam and Mohamed Wiem Mkaouer and Abdullatif Ghallab and Vaibhav Rupapara and Patrick Bernard Washington and Ernesto Lee and Imran Ashraf",
     "authorNames": [
