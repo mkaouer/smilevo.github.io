@@ -1,6 +1,8 @@
 import { events, safeUrl } from '@/lib/content';
 import PageHeading from '@/components/page-heading';
 import EventDate from '@/components/event-date';
+import PhotoCarousel from '@/components/photo-carousel';
+import Link from 'next/link';
 export const metadata = {
   title: 'Events',
   description:
@@ -25,11 +27,19 @@ export default function Events() {
             </h2>
             {e.summary && <p>{e.summary}</p>}
             {e.location && <p>{e.location}</p>}
+            {e.publicationId && (
+              <p>
+                <Link href={`/publications/${e.publicationId}/`}>Read the paper</Link>
+              </p>
+            )}
             {(e.type || safeUrl(e.video)) && (
               <p className="event-meta">
                 {e.type && <span>{e.type}</span>}
                 {safeUrl(e.video) && <a href={safeUrl(e.video)}>Watch the recording</a>}
               </p>
+            )}
+            {e.photos?.length > 0 && (
+              <PhotoCarousel photos={e.photos} label={`Photos from ${e.title}`} />
             )}
           </div>
         </article>
