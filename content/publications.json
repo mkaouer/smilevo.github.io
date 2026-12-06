@@ -1012,6 +1012,8 @@
   },
   {
     "id": "aljedaani-2024-accessible",
+    "pdf": "/resources/pubpdfs/aljedaani-2024-accessible.pdf",
+    "rightsNotice": "© 2024 Copyright held by the owner/author(s).",
     "title": "Accessible Gaming Through Better Captions: A Study on Captions Preferences and Inclusivity of Deaf and Hard-of-Hearing Players",
     "authors": "Wajdi Aljedaani and Marcelo M. Eler and Lorene E. Keeland and Hamed Jalali and Khaled Al-Raddah and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -1042,6 +1044,8 @@
   },
   {
     "id": "deo-2024-analyzing",
+    "pdf": "/resources/pubpdfs/deo-2024-analyzing.pdf",
+    "rightsNotice": "© 2024 Copyright held by the owner/author(s).",
     "title": "Analyzing Developer-ChatGPT Conversations for Software Refactoring: An Exploratory Study",
     "authors": "Soham Deo and Divya Hinge and Omkar Sandip Chavan and Yaxuan Olivia Wang and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -1259,6 +1263,8 @@
   },
   {
     "id": "begoug-2024-finegrained",
+    "pdf": "/resources/pubpdfs/begoug-2024-finegrained.pdf",
+    "rightsNotice": "© 2024 Copyright held by the owner/author(s).",
     "title": "Fine-Grained Just-In-Time Defect Prediction at the Block Level in Infrastructure-as-Code (IaC)",
     "authors": "Mahi Begoug and Moataz Chouchen and Ali Ouni and Eman Abdullah AlOmar and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -1295,6 +1301,8 @@
   },
   {
     "id": "aljedaani-2024-from",
+    "pdf": "/resources/pubpdfs/aljedaani-2024-from.pdf",
+    "rightsNotice": "© 2024 Copyright held by the owner/author(s).",
     "title": "From Boring to Boarding: Transforming Refactoring Education with Game-Based Learning",
     "authors": "Wajdi Aljedaani and Anwar Ghammam and Mohamed Wiem Mkaouer and Marouane Kessentini",
     "authorNames": [
@@ -1368,6 +1376,8 @@
   },
   {
     "id": "chouchen-2024-how",
+    "pdf": "/resources/pubpdfs/chouchen-2024-how.pdf",
+    "rightsNotice": "© 2024 Copyright held by the owner/author(s).",
     "title": "How Do Software Developers Use ChatGPT? An Exploratory Study on GitHub Pull Requests",
     "authors": "Moataz Chouchen and Narjes Bessghaier and Mahi Begoug and Ali Ouni and Eman Abdullah AlOmar and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -1479,6 +1489,8 @@
   },
   {
     "id": "chouchen-2024-multicr",
+    "pdf": "/resources/pubpdfs/chouchen-2024-multicr.pdf",
+    "rightsNotice": "© 2024 Copyright held by the owner/author(s).",
     "title": "MULTICR: Predicting Merged and Abandoned Code Changes in Modern Code Review Using Multi-Objective Search",
     "authors": "Moataz Chouchen and Ali Ouni and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -1654,6 +1666,8 @@
   },
   {
     "id": "bessghaier-2024-what",
+    "pdf": "/resources/pubpdfs/bessghaier-2024-what.pdf",
+    "rightsNotice": "© 2023 Copyright held by the owner/author(s). Publication rights licensed to ACM.",
     "title": "What Constitutes the Deployment and Runtime Configuration System? An Empirical Study on OpenStack Projects",
     "authors": "Narjes Bessghaier and Mohammed Sayagh and Ali Ouni and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -1722,6 +1736,8 @@
   },
   {
     "id": "ouni-2023-empirical",
+    "pdf": "/resources/pubpdfs/ouni-2023-empirical.pdf",
+    "rightsNotice": "© 2023 Copyright held by the owner/author(s).",
     "title": "An Empirical Study on Continuous Integration Trends, Topics and Challenges in Stack Overflow",
     "authors": "Ali Ouni and Islem Saidani and Eman Abdullah AlOmar and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -2111,6 +2127,8 @@
   },
   {
     "id": "palonis-2023-largescale",
+    "pdf": "/resources/pubpdfs/palonis-2023-largescale.pdf",
+    "rightsNotice": "© 2023 Copyright held by the owner/author(s).",
     "title": "Large-Scale Anonymized Text-based Disability Discourse Dataset",
     "authors": "Brandon Palonis and Samantha Jane Dobesh and Selah Bellscheidt and Mohamed Wiem Mkaouer and Yudong Liu and Yasmine N. Elglaly",
     "authorNames": [
@@ -2275,6 +2293,8 @@
   },
   {
     "id": "aljedaani-2023-teachers",
+    "pdf": "/resources/pubpdfs/aljedaani-2023-teachers.pdf",
+    "rightsNotice": "© 2023 Copyright held by the owner/author(s).",
     "title": "Teachers Perspectives on Transition to Online Teaching Deaf and Hard-of-Hearing Students during the COVID-19 Pandemic: A Case Study",
     "authors": "Wajdi Aljedaani and Mona Aljedaani and Mohamed Wiem Mkaouer and Stephanie Ludi",
     "authorNames": [
@@ -2456,6 +2476,8 @@
   },
   {
     "id": "alshoaibi-2022-detection",
+    "pdf": "/resources/pubpdfs/alshoaibi-2022-detection.pdf",
+    "rightsNotice": "© 2022 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.",
     "title": "On the detection of performance regression introducing code changes: Experience from the git project",
     "authors": "Deema Alshoaibi and Ikram Chaabane and Kevin Hannigan and Ali Ouni and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -2492,6 +2514,8 @@
   },
   {
     "id": "arias-2022-accessibility",
+    "pdf": "/resources/pubpdfs/arias-2022-accessibility.pdf",
+    "rightsNotice": "© 2022 Copyright held by the owner/author(s).",
     "title": "Accessibility Feedback in Mobile Application Reviews: A Dataset of Reviews and Accessibility Guidelines",
     "authors": "Jose E. Reyes Arias and Kale Kurtzhall and Di Pham and Mohamed Wiem Mkaouer and Yasmine N. El-Glaly",
     "authorNames": [
@@ -2813,6 +2837,8 @@
   },
   {
     "id": "daaji-2022-multicriteria",
+    "pdf": "/resources/pubpdfs/daaji-2022-multicriteria.pdf",
+    "rightsNotice": "Author version. The definitive version is published in ACM Transactions on Internet Technology 22(1), Article 12, 2021.",
     "title": "Multi-criteria Web Services Selection: Balancing the Quality of Design and Quality of Service",
     "authors": "Marwa Daaji and Ali Ouni and Mohamed Mohsen Gammoudi and Salah Bouktif and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -2926,6 +2952,8 @@
   },
   {
     "id": "alexandre-2022-identification",
+    "pdf": "/resources/pubpdfs/alexandre-2022-identification.pdf",
+    "rightsNotice": "© 2022 Copyright held by the owner/author(s).",
     "title": "On the Identification of Third-Party Library Usage Patterns for Android Applications",
     "authors": "Richardson Alexandre and Ali Ouni and Mohamed Aymen Saied and Salah Bouktif and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -4382,6 +4410,8 @@
   },
   {
     "id": "peruma-2020-exploratory",
+    "pdf": "/resources/pubpdfs/peruma-2020-exploratory.pdf",
+    "rightsNotice": "© 2020 Copyright held by the owner/author(s).",
     "title": "An exploratory study on the refactoring of unit test files in android applications",
     "authors": "Anthony Peruma and Christian D Newman and Mohamed Wiem Mkaouer and Ali Ouni and Fabio Palomba",
     "authorNames": [
@@ -4802,6 +4832,8 @@
   },
   {
     "id": "sarwar-2020-multi",
+    "pdf": "/resources/pubpdfs/sarwar-2020-multi.pdf",
+    "rightsNotice": "© 2020 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.",
     "title": "Multi-label Classification of Commit Messages using Transfer Learning",
     "authors": "Muhammad Usman Sarwar and Sarim Zafar and Mohamed Wiem Mkaouer and Gursimran Singh Walia and Muhammad Zubair Malik",
     "authorNames": [
