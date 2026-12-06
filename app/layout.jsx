@@ -7,7 +7,7 @@ import './globals.css';
 export const metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: 'SMILE Research Group · University of Michigan-Flint',
+    default: 'SMILE Research Group · University of Michigan',
     template: '%s · SMILE Research Group',
   },
   description: site.description,
@@ -63,7 +63,7 @@ gtag('js',new Date());gtag('config','${GA_ID}');`}
               <a href="https://directory.umflint.edu/cit/mmkaouer">
                 College of Innovation &amp; Technology
               </a>{' '}
-              at the <a href="https://umflint.edu/">University of Michigan-Flint</a>.
+              at the <a href="https://umich.edu/">University of Michigan</a>.
             </div>
             <div>
               Content © Mohamed Wiem Mkaouer and the SMILE Research Group, CC BY-NC 4.0 except where

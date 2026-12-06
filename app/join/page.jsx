@@ -5,7 +5,7 @@ import PageHeading from '@/components/page-heading';
 export const metadata = {
   title: 'Join us',
   description:
-    'Opportunities for students at all levels to join the SMILE Research Group at the University of Michigan-Flint.',
+    'Opportunities for students at all levels to join the SMILE Research Group at the University of Michigan.',
   alternates: { canonical: '/join/' },
 };
 
@@ -15,7 +15,7 @@ export default function Join() {
     <>
       <PageHeading title="Join us">
         We welcome motivated students at all levels (bachelor’s, master’s and PhD) to join the SMILE
-        Research Group at the University of Michigan-Flint.
+        Research Group at the University of Michigan.
       </PageHeading>
       {pageContent.recruitment.trim() && (
         <section className="section prose">
