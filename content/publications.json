@@ -2205,6 +2205,8 @@
   },
   {
     "id": "khlifi-2023-multilabel",
+    "pdf": "/resources/pubpdfs/khlifi-2023-multilabel.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in the European Conference on Symbolic and Quantitative Approaches with Uncertainty (ECSQARU) 2023.",
     "title": "Multi-label Classification of Mobile Application User Reviews Using Neural Language Models",
     "authors": "Ghaith Khlifi and Ilyes Jenhani and Montassar Ben Messaoud and Mohamed Wiem Mkaouer",
     "authorNames": [
