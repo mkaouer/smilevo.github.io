@@ -3510,6 +3510,8 @@
   },
   {
     "id": "ghadhab-2021-augmenting",
+    "pdf": "/resources/pubpdfs/ghadhab-2021-augmenting.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in Information and Software Technology.",
     "title": "Augmenting commit classification by using fine-grained source code changes and a pre-trained deep neural language model",
     "authors": "Lobna Ghadhab and Ilyes Jenhani and Mohamed Wiem Mkaouer and Montassar Ben Messaoud",
     "authorNames": [
@@ -4926,6 +4928,8 @@
   },
   {
     "id": "bessghaier-2020-diffusion",
+    "pdf": "/resources/pubpdfs/bessghaier-2020-diffusion.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in the IEEE International Conference on Services Computing (SCC) 2020.",
     "title": "On the Diffusion and Impact of Code Smells in Web Applications",
     "authors": "Narjes Bessghaier and Ali Ouni and Mohamed Wiem Mkaouer",
     "authorNames": [
