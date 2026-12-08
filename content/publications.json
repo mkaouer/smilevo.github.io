@@ -916,6 +916,8 @@
   },
   {
     "id": "bessghaier-2025-understanding",
+    "pdf": "/resources/pubpdfs/bessghaier-2025-understanding.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in Empirical Software Engineering.",
     "title": "Towards understanding code review practices for infrastructure-as-code: An empirical study on OpenStack projects",
     "authors": "Narjes Bessghaier and Ali Ouni and Mohammed Sayagh and Moataz Chouchen and Mohamed Wiem Mkaouer",
     "authorNames": [
