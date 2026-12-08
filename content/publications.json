@@ -3298,6 +3298,8 @@
   },
   {
     "id": "bessghaier-2021-longitudinal",
+    "pdf": "/resources/pubpdfs/bessghaier-2021-longitudinal.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in Software Quality Journal.",
     "title": "A longitudinal exploratory study on code smells in server side web applications",
     "authors": "Narjes Bessghaier and Ali Ouni and Mohamed Wiem Mkaouer",
     "authorNames": [
