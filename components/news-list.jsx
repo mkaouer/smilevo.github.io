@@ -12,6 +12,11 @@ export default function NewsList({ news, compact = false }) {
         <EventDate date={n.date} />
         <div className="prose">
           <ReactMarkdown>{n.headline}</ReactMarkdown>
+          {!compact && n.image && (
+            <figure className="news-photo">
+              <img src={n.image} alt={n.imageAlt || ''} loading="lazy" />
+            </figure>
+          )}
           {!compact &&
             (relatedPeople.length > 0 ||
               n.publicationIds?.length > 0 ||

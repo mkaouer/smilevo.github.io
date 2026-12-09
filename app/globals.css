@@ -652,6 +652,14 @@ h2 + .news-item {
 .news-item p {
   margin: 0;
 }
+.news-photo {
+  margin: 16px 0 0;
+}
+.news-photo img {
+  max-width: 560px;
+  width: 100%;
+  height: auto;
+}
 .signup {
   max-width: 550px;
   background: var(--wash);
