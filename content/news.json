@@ -57,6 +57,16 @@
     "imageAlt": "Six people standing together in front of a wall-mounted display in a classroom during the seminar visit"
   },
   {
+    "id": "25-08-19-vermeg-tbs",
+    "date": "2025-08-19",
+    "headline": "**Tunis Business School and VERMEG: an internship that led to two publications.** A bachelor's internship at Tunis Business School (TBS), based on an industrial use case with VERMEG Tunisia, produced a full paper in the Journal of Systems and Software and a short version in IT Professional magazine. TBS students Ahmed Nour and Ilyes Ben Khalifa led the study and finalized the prototypes, with mentors Montassar Ben Messaoud (TBS), Mohamed Tounsi (VERMEG), and Mohamed Wiem Mkaouer. Funded by the Tunisian Young Researchers' Encouragement Program (Ed. 2022, 22PEJC-D3P2).",
+    "publicationIds": [
+      "messaoud-2026-hierarchical"
+    ],
+    "image": "/images/news/vermeg-tbs-2025.jpg",
+    "imageAlt": "Five people seated around a table in a meeting room, with a screen behind them showing the title page of the Vermeg concrete-defects paper"
+  },
+  {
     "id": "25-05-21-msr-2025",
     "date": "2025-05-21",
     "headline": "**MSR 2025 presentations.** Taha Draoui, Meriem Mastouri, and Emna Ksontini presented the group's work at MSR 2025, and it was great to catch up with Christian Newman and Anthony Peruma. Proud to see Carol Wong, Anthony's PhD student, present too.",
