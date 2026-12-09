@@ -42,6 +42,14 @@
     "imageAlt": "Graphic announcing the MWIN 2026 Fellows, with headshots of the six Michigan Wolverine Innovation Network fellows"
   },
   {
+    "id": "25-11-12-cascon-2025",
+    "date": "2025-11-12",
+    "headline": "**Presented at CASCON 2025.** Mohamed presented the group's study of how developers ask ChatGPT for code refactoring at the International Conference on Collaborative Advances in Software and Computing (CASCON 2025). The team text-mined 715 refactoring-related interactions from nearly 30,000 ChatGPT prompts and responses to analyze developers' explicit refactoring intentions, in collaboration with Eman Abdullah AlOmar, Luo Xu, Sofia Martinez, Anthony Peruma, Christian D. Newman, and Ali Ouni.",
+    "publicationIds": ["alomar-2025-chatgpt"],
+    "image": "/images/news/cascon-2025.jpg",
+    "imageAlt": "A speaker presenting at a conference session, with a slide shown on the projector screen behind them"
+  },
+  {
     "id": "25-05-21-msr-2025",
     "date": "2025-05-21",
     "headline": "**MSR 2025 presentations.** Taha Draoui, Meriem Mastouri, and Emna Ksontini presented the group's work at MSR 2025, and it was great to catch up with Christian Newman and Anthony Peruma. Proud to see Carol Wong, Anthony's PhD student, present too.",
