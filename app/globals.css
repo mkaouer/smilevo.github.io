@@ -1811,21 +1811,38 @@ h2 + .news-item {
   font-weight: 600;
   fill: var(--ink);
 }
+.tl-book {
+  fill: #5a9e7c;
+  background: #5a9e7c;
+}
 .tl-conference {
-  fill: #00274c;
-  background: #00274c;
+  fill: #c9b98a;
+  background: #c9b98a;
 }
 .tl-article {
-  fill: #3f6ea5;
-  background: #3f6ea5;
+  fill: #e8a22e;
+  background: #e8a22e;
 }
 .tl-preprint {
-  fill: #ffcb05;
-  background: #ffcb05;
+  fill: #49aabd;
+  background: #49aabd;
 }
-.tl-book {
-  fill: #8a96a6;
-  background: #8a96a6;
+.pub-entry.tl-edge-book {
+  border-left-color: #5a9e7c;
+}
+.pub-entry.tl-edge-conference {
+  border-left-color: #c9b98a;
+}
+.pub-entry.tl-edge-article {
+  border-left-color: #e8a22e;
+}
+.pub-entry.tl-edge-preprint {
+  border-left-color: #49aabd;
+}
+.timeline-seg {
+  font-size: 11px;
+  fill: #4a4130;
+  pointer-events: none;
 }
 .timeline-legend {
   display: flex;
@@ -1848,4 +1865,69 @@ h2 + .news-item {
   fill-opacity: 0.85;
   stroke: #fff;
   stroke-width: 1;
+}
+
+/* Publication list in the style of csauthors.net */
+.type-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 16px;
+  margin: 8px 0 20px;
+  font-size: 14px;
+}
+.type-legend ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.type-legend button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  padding: 2px 6px;
+  cursor: pointer;
+}
+.type-legend button:hover,
+.type-legend button[aria-pressed='true'] {
+  border-color: var(--blue);
+  background: var(--wash);
+}
+.pub-year {
+  margin: 36px 0 12px;
+  font-size: 24px;
+}
+.pub-entry {
+  margin: 0 0 18px;
+  padding: 2px 0 2px 12px;
+  border-left: 5px solid var(--line);
+}
+.pub-entry h3 {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.35;
+}
+.pub-entry h3 a {
+  color: var(--ink);
+}
+.pub-entry p {
+  margin: 3px 0 0;
+  font-size: 14px;
+}
+.pub-entry .authors {
+  font-style: italic;
+  color: var(--blue);
+}
+.pub-venue {
+  color: var(--muted);
+}
+.pub-links {
+  display: flex;
+  gap: 14px;
+  font-size: 13px;
 }

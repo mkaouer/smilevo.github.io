@@ -1,4 +1,5 @@
 import { timeline, TYPE_ORDER, TYPE_LABEL } from '@/lib/analytics.mjs';
+import TypeLegend from './type-legend';
 
 const W = 960;
 const H = 320;
@@ -55,9 +56,21 @@ export default function PublicationTimeline({ papers }) {
                 const h = y(acc) - y1;
                 acc += n;
                 return (
-                  <rect key={t} x={x} y={y1} width={bw} height={h} className={`tl-${t}`}>
-                    <title>{`${r.year}: ${n} ${TYPE_LABEL[t].toLowerCase()}${n === 1 ? '' : 's'}`}</title>
-                  </rect>
+                  <g key={t}>
+                    <rect x={x} y={y1} width={bw} height={h} className={`tl-${t}`}>
+                      <title>{`${r.year}: ${n} ${TYPE_LABEL[t].toLowerCase()}${n === 1 ? '' : 's'}`}</title>
+                    </rect>
+                    {h >= 13 && (
+                      <text
+                        x={x + bw / 2}
+                        y={y1 + h / 2 + 4}
+                        textAnchor="middle"
+                        className="timeline-seg"
+                      >
+                        {n}
+                      </text>
+                    )}
+                  </g>
                 );
               })}
               {r.total > 0 && (
@@ -77,13 +90,7 @@ export default function PublicationTimeline({ papers }) {
           );
         })}
       </svg>
-      <ul className="timeline-legend">
-        {TYPE_ORDER.map((t) => (
-          <li key={t}>
-            <span className={`swatch tl-${t}`} aria-hidden="true" /> {TYPE_LABEL[t]}
-          </li>
-        ))}
-      </ul>
+      <TypeLegend />
     </figure>
   );
 }
