@@ -2103,5 +2103,53 @@
     "links": {
       "github": "https://github.com/mayanour4"
     }
+  },
+  {
+    "id": "brahim-hnich",
+    "name": "Brahim Hnich",
+    "role": "Collaborator",
+    "status": "collaborator",
+    "priority": 5,
+    "topics": [
+      "Software Engineering",
+      "Artificial Intelligence"
+    ],
+    "image": "/resources/headshots/brahim-hnich.jpg",
+    "links": {
+      "scholar": "https://scholar.google.com/citations?user=2oRyj9QAAAAJ&hl=en"
+    }
+  },
+  {
+    "id": "ali-ben-mrad",
+    "name": "Ali Ben Mrad",
+    "role": "Collaborator",
+    "status": "collaborator",
+    "priority": 5,
+    "topics": [
+      "Software Engineering",
+      "Artificial Intelligence"
+    ],
+    "image": "/resources/headshots/ali-ben-mrad.jpg",
+    "links": {
+      "scholar": "https://scholar.google.com/citations?user=kQirg8gAAAAJ&hl=fr"
+    }
+  },
+  {
+    "id": "montassar-ben-messaoud",
+    "name": "Montassar Ben Messaoud",
+    "role": "Assistant Professor of Business Computing",
+    "status": "collaborator",
+    "priority": 5,
+    "topics": [
+      "Software Engineering",
+      "Software Quality",
+      "AI for Software Engineering",
+      "Software Compliance"
+    ],
+    "image": "/resources/headshots/montassar-ben-messaoud.jpg",
+    "organization": "Tunis Business School",
+    "links": {
+      "scholar": "https://scholar.google.com/citations?hl=fr&user=f4D2zv0AAAAJ"
+    }
   }
 ]
