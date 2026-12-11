@@ -1,7 +1,8 @@
 'use client';
 import { useMemo, useState } from 'react';
 import { displayVenue, filterPapers } from '@/lib/publications.mjs';
-import PaperCard from './paper-card';
+import PublicationEntry from './publication-entry';
+import TypeLegend from './type-legend';
 export default function PublicationExplorer({ papers, people }) {
   const [query, setQuery] = useState('');
   const [year, setYear] = useState('');
@@ -28,6 +29,14 @@ export default function PublicationExplorer({ papers, people }) {
       }),
     [papers, people, query, year, author, topic, venue, type, awardsOnly],
   );
+  const byYear = useMemo(() => {
+    const groups = new Map();
+    for (const p of [...results].sort((a, b) => b.year - a.year)) {
+      if (!groups.has(p.year)) groups.set(p.year, []);
+      groups.get(p.year).push(p);
+    }
+    return [...groups];
+  }, [results]);
   const activeFilters = [
     year && { key: 'year', label: `Year: ${year}`, clear: () => setYear('') },
     author && {
@@ -147,10 +156,22 @@ export default function PublicationExplorer({ papers, people }) {
           </button>
         )}
       </div>
+      <TypeLegend
+        counts={results.reduce((c, p) => ({ ...c, [p.type]: (c[p.type] || 0) + 1 }), {})}
+        active={type}
+        onToggle={setType}
+      />
       {results.length ? (
-        <div className="paper-list">
-          {results.map((p) => (
-            <PaperCard key={p.id} paper={p} headingLevel={2} />
+        <div className="pub-list">
+          {byYear.map(([y, items]) => (
+            <section key={y} aria-labelledby={`year-${y}`}>
+              <h2 id={`year-${y}`} className="pub-year">
+                {y}
+              </h2>
+              {items.map((p) => (
+                <PublicationEntry key={p.id} paper={p} />
+              ))}
+            </section>
           ))}
         </div>
       ) : (
