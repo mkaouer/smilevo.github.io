@@ -1,6 +1,8 @@
 import worldMap from '@/content/world-map.json';
 import { mapName } from '@/lib/analytics.mjs';
 
+// Only the busiest countries get a count bubble; the rest are shaded.
+const BUBBLE_MIN = 100;
 const fmt = (n) => n.toLocaleString('en-US');
 const shade = (v, max) => {
   const t = Math.sqrt(v / max);
@@ -20,9 +22,9 @@ export default function WorldMap({ countries }) {
     ...worldMap.countries.map((c) => ({ ...c, x: c.cx, y: c.cy })),
     ...worldMap.extras,
   ]
-    .filter((c) => byName.has(c.name) && c.x != null)
+    .filter((c) => byName.has(c.name) && c.x != null && byName.get(c.name) >= BUBBLE_MIN)
     .map((c) => ({ name: c.name, x: c.x, y: c.y, n: byName.get(c.name) }));
-  const radius = (n) => 7 + 15 * Math.sqrt(n / max);
+  const radius = (n) => 8 + 14 * Math.sqrt(n / max);
   return (
     <figure className="world-map">
       <svg
