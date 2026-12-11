@@ -50,6 +50,13 @@
     "imageAlt": "A speaker presenting at a conference session, with a slide shown on the projector screen behind them"
   },
   {
+    "id": "25-10-03-bouaynaya-visit",
+    "date": "2025-10-03",
+    "headline": "**Seminar by Dr. Nidhal Carla Bouaynaya (Rowan University).** The UM-Flint College of Innovation & Technology hosted Dr. Bouaynaya, who met with faculty, students, and research assistants, toured the labs, and gave the seminar \"Towards Self-Aware Artificial Intelligence – Lessons Learned from Optimal Estimation Theory\". Her talk presented Bayesian deep learning methods that let AI models quantify their own uncertainty, resist adversarial attacks, and improve reliability in areas such as healthcare, autonomous systems, and cybersecurity.",
+    "image": "/images/news/bouaynaya-visit-2025.jpg",
+    "imageAlt": "Six people standing together in front of a wall-mounted display in a classroom during the seminar visit"
+  },
+  {
     "id": "25-05-21-msr-2025",
     "date": "2025-05-21",
     "headline": "**MSR 2025 presentations.** Taha Draoui, Meriem Mastouri, and Emna Ksontini presented the group's work at MSR 2025, and it was great to catch up with Christian Newman and Anthony Peruma. Proud to see Carol Wong, Anthony's PhD student, present too.",
