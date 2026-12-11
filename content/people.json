@@ -1875,6 +1875,7 @@
     "role": "Software Engineering Undergraduate",
     "status": "alumni",
     "priority": 5,
+    "image": "/resources/headshots/ben-radley.jpg",
     "topics": [
       "Software testing",
       "Test smells"
