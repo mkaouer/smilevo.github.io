@@ -67,6 +67,13 @@
     "imageAlt": "Five people seated around a table in a meeting room, with a screen behind them showing the title page of the Vermeg concrete-defects paper"
   },
   {
+    "id": "25-06-15-aise-2025",
+    "date": "2025-06-15",
+    "headline": "**AISE 2025 summer school.** The IEEE CIS Summer School on Artificial Intelligence for Software Engineering, organized by the AISE initiative with the IEEE Computational Intelligence Society and Vermeg, took place at IHEC Carthage in Tunis. Mohamed gave an invited talk, \"Bridging the Gap: AI-Driven Software Testing and Quality Assurance\", and met many students and early-career researchers working at the intersection of AI and software engineering. Thank you to the organizers, speakers, and every participant for the discussions, ideas, and collaborations that started there.",
+    "image": "/images/news/aise-2025.jpg",
+    "imageAlt": "Large group photo of summer school participants standing around a white AISE sign in front of a whitewashed building at IHEC Carthage"
+  },
+  {
     "id": "25-05-21-msr-2025",
     "date": "2025-05-21",
     "headline": "**MSR 2025 presentations.** Taha Draoui, Meriem Mastouri, and Emna Ksontini presented the group's work at MSR 2025, and it was great to catch up with Christian Newman and Anthony Peruma. Proud to see Carol Wong, Anthony's PhD student, present too.",
