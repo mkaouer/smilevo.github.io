@@ -1852,6 +1852,7 @@
     "role": "Software Engineering Undergraduate",
     "status": "alumni",
     "priority": 5,
+    "image": "/resources/headshots/noah-britton.jpg",
     "topics": [
       "Software testing",
       "Test smells"
