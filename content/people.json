@@ -2158,6 +2158,7 @@
     "role": "PhD Student",
     "status": "member",
     "priority": 3,
+    "image": "/resources/headshots/sabrine-boussema.jpg",
     "topics": [
       "Software Engineering",
       "Software Testing and Debugging",
