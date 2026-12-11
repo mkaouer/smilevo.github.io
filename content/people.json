@@ -2151,5 +2151,17 @@
     "links": {
       "scholar": "https://scholar.google.com/citations?hl=fr&user=f4D2zv0AAAAJ"
     }
+  },
+  {
+    "id": "sabrine-boussema",
+    "name": "Sabrine Boussema",
+    "role": "PhD Student",
+    "status": "member",
+    "priority": 3,
+    "topics": [
+      "Software Engineering",
+      "Software Testing and Debugging",
+      "Scientific Computing and Data Management"
+    ]
   }
 ]
