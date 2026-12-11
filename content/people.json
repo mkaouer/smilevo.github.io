@@ -1918,6 +1918,7 @@
     "role": "Software Engineering Undergraduate",
     "status": "alumni",
     "priority": 5,
+    "image": "/resources/headshots/cameron-riu.jpg",
     "topics": [
       "Software testing",
       "Test smells"
