@@ -35,6 +35,13 @@
     "headline": "**AntiCopyPaster 3.0 in TOSEM.** \"AntiCopyPaster 3.0: Just-in-Time Clone Refactoring\" appears in ACM Transactions on Software Engineering and Methodology."
   },
   {
+    "id": "25-05-21-msr-2025",
+    "date": "2025-05-21",
+    "headline": "**MSR 2025 presentations.** Taha Draoui, Meriem Mastouri, and Emna Ksontini presented the group's work at MSR 2025, and it was great to catch up with Christian Newman and Anthony Peruma. Proud to see Carol Wong, Anthony's PhD student, present too.",
+    "image": "/images/news/msr-2025.jpg",
+    "imageAlt": "Seven researchers from the group and its collaborators standing together in a conference hallway at MSR 2025"
+  },
+  {
     "id": "25-04-01-icpc-honorable-mention",
     "date": "2025",
     "headline": "**Honorable Mention at ICPC 2025** for \"SCALAR: A Part-of-speech Tagger for Identifiers\"."
