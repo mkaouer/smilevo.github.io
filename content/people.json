@@ -1985,6 +1985,7 @@
     "role": "Software Engineering Undergraduate",
     "status": "alumni",
     "priority": 5,
+    "image": "/resources/headshots/bendrix-bailey.jpg",
     "topics": [
       "Software testing",
       "Test smells"
