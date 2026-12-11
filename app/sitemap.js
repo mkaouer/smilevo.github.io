@@ -5,6 +5,7 @@ export default function sitemap() {
     '/',
     '/team/',
     '/publications/',
+    '/publications/analytics/',
     '/news/',
     '/social/',
     '/awards/',

@@ -1751,3 +1751,95 @@ h2 + .news-item {
     max-width: 420px;
   }
 }
+
+/* Publications Analytics */
+.analytics-link {
+  margin: 0 0 24px;
+  font-weight: 600;
+}
+.analytics-section {
+  margin: 0 0 40px;
+}
+.world-map,
+.timeline {
+  margin: 16px 0 0;
+}
+.world-map svg,
+.timeline-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.world-map .country {
+  stroke: #fff;
+  stroke-width: 0.5;
+}
+.world-map .bubble circle {
+  fill: #00274c;
+  fill-opacity: 0.85;
+  stroke: #fff;
+  stroke-width: 1.5;
+}
+.world-map .bubble text {
+  fill: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  pointer-events: none;
+}
+.map-table {
+  margin-top: 12px;
+  font-size: 15px;
+}
+.map-table summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.map-table ol {
+  columns: 3 200px;
+  margin: 10px 0 0;
+  padding-left: 22px;
+}
+.timeline-grid {
+  stroke: var(--line);
+}
+.timeline-axis {
+  font-size: 12px;
+  fill: var(--muted);
+}
+.timeline-total {
+  font-size: 12px;
+  font-weight: 600;
+  fill: var(--ink);
+}
+.tl-conference {
+  fill: #00274c;
+  background: #00274c;
+}
+.tl-article {
+  fill: #3f6ea5;
+  background: #3f6ea5;
+}
+.tl-preprint {
+  fill: #ffcb05;
+  background: #ffcb05;
+}
+.tl-book {
+  fill: #8a96a6;
+  background: #8a96a6;
+}
+.timeline-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  font-size: 14px;
+}
+.swatch {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  vertical-align: -1px;
+}
