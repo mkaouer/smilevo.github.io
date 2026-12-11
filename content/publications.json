@@ -916,6 +916,8 @@
   },
   {
     "id": "bessghaier-2025-understanding",
+    "pdf": "/resources/pubpdfs/bessghaier-2025-understanding.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in Empirical Software Engineering.",
     "title": "Towards understanding code review practices for infrastructure-as-code: An empirical study on OpenStack projects",
     "authors": "Narjes Bessghaier and Ali Ouni and Mohammed Sayagh and Moataz Chouchen and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -1603,6 +1605,8 @@
   },
   {
     "id": "messaoud-2024-prduplichecker",
+    "pdf": "/resources/pubpdfs/messaoud-2024-prduplichecker.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in International Journal of System Assurance Engineering and Management, 2024.",
     "title": "PR-DupliChecker: detecting duplicate pull requests in Fork-based workflows",
     "authors": "Montassar Ben Messaoud and Rania Ben Chekaya and Mohamed Wiem Mkaouer and Ilyes Jenhani and Wajdi Aljedaani",
     "authorNames": [
@@ -1847,6 +1851,8 @@
   },
   {
     "id": "daaji-2023-bpel",
+    "pdf": "/resources/pubpdfs/daaji-2023-bpel.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in Journal of Systems and Software.",
     "title": "BPEL process defects prediction using multi-objective evolutionary search",
     "authors": "Marwa Daaji and Ali Ouni and Mohamed Mohsen Gammoudi and Salah Bouktif and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -2026,6 +2032,8 @@
   },
   {
     "id": "almarimi-2023-improving",
+    "pdf": "/resources/pubpdfs/almarimi-2023-improving.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in Journal of Software: Evolution and Process.",
     "title": "Improving the detection of community smells through socio-technical and sentiment analysis",
     "authors": "Nuri Almarimi and Ali Ouni and Moataz Chouchen and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -2199,6 +2207,8 @@
   },
   {
     "id": "khlifi-2023-multilabel",
+    "pdf": "/resources/pubpdfs/khlifi-2023-multilabel.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in the European Conference on Symbolic and Quantitative Approaches with Uncertainty (ECSQARU) 2023.",
     "title": "Multi-label Classification of Mobile Application User Reviews Using Neural Language Models",
     "authors": "Ghaith Khlifi and Ilyes Jenhani and Montassar Ben Messaoud and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -2228,6 +2238,8 @@
   },
   {
     "id": "ouni-2023-impact",
+    "pdf": "/resources/pubpdfs/ouni-2023-impact.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in Journal of Systems and Software.",
     "title": "On the impact of single and co-occurrent refactorings on quality attributes in android applications",
     "authors": "Ali Ouni and Eman Abdullah AlOmar and Oumayma Hamdi and Mel Ó Cinnéide and Mohamed Wiem Mkaouer and Mohamed Aymen Saied",
     "authorNames": [
@@ -2658,6 +2670,8 @@
   },
   {
     "id": "saidani-2022-detecting",
+    "pdf": "/resources/pubpdfs/saidani-2022-detecting.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in IEEE Transactions on Software Engineering.",
     "title": "Detecting Continuous Integration Skip Commits Using Multi-Objective Evolutionary Search",
     "authors": "Islem Saidani and Ali Ouni and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -2733,6 +2747,8 @@
   },
   {
     "id": "sellami-2022-improving",
+    "pdf": "/resources/pubpdfs/sellami-2022-improving.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in Information and Software Technology.",
     "title": "Improving microservices extraction using evolutionary search",
     "authors": "Khaled Sellami and Ali Ouni and Mohamed Aymen Saied and Salah Bouktif and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -3110,6 +3126,8 @@
   },
   {
     "id": "alshoaibi-2022-searchbased",
+    "pdf": "/resources/pubpdfs/alshoaibi-2022-searchbased.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in Swarm and Evolutionary Computation.",
     "title": "Search-based detection of code changes introducing performance regression",
     "authors": "Deema Alshoaibi and Mohamed Wiem Mkaouer and Ali Ouni and Abdulmutalib Wahaishi and Travis Desell and Makram Soui",
     "authorNames": [
@@ -3144,6 +3162,8 @@
   },
   {
     "id": "deshpande-2022-searchbased",
+    "pdf": "/resources/pubpdfs/deshpande-2022-searchbased.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in EvoApplications 2022.",
     "title": "Search-Based Third-Party Library Migration at the Method-Level",
     "authors": "Niranjana Deshpande and Mohamed Wiem Mkaouer and Ali Ouni and Naveen Sharma",
     "authorNames": [
@@ -3284,6 +3304,8 @@
   },
   {
     "id": "bessghaier-2021-longitudinal",
+    "pdf": "/resources/pubpdfs/bessghaier-2021-longitudinal.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in Software Quality Journal.",
     "title": "A longitudinal exploratory study on code smells in server side web applications",
     "authors": "Narjes Bessghaier and Ali Ouni and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -3315,6 +3337,8 @@
   },
   {
     "id": "hamdi-2021-longitudinal",
+    "pdf": "/resources/pubpdfs/hamdi-2021-longitudinal.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in Information and Software Technology.",
     "title": "A longitudinal study of the impact of refactoring in android applications",
     "authors": "Oumayma Hamdi and Ali Ouni and Mel Ó Cinnéide and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -3490,6 +3514,8 @@
   },
   {
     "id": "ghadhab-2021-augmenting",
+    "pdf": "/resources/pubpdfs/ghadhab-2021-augmenting.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in Information and Software Technology.",
     "title": "Augmenting commit classification by using fine-grained source code changes and a pre-trained deep neural language model",
     "authors": "Lobna Ghadhab and Ilyes Jenhani and Mohamed Wiem Mkaouer and Montassar Ben Messaoud",
     "authorNames": [
@@ -4906,6 +4932,8 @@
   },
   {
     "id": "bessghaier-2020-diffusion",
+    "pdf": "/resources/pubpdfs/bessghaier-2020-diffusion.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in the International Conference on Services Computing (SCC) 2020.",
     "title": "On the Diffusion and Impact of Code Smells in Web Applications",
     "authors": "Narjes Bessghaier and Ali Ouni and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -5141,6 +5169,8 @@
   },
   {
     "id": "saidani-2020-web",
+    "pdf": "/resources/pubpdfs/saidani-2020-web.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in the International Conference on Web Services (ICWS) 2020.",
     "title": "Web Service API Anti-patterns Detection as a Multi-label Learning Problem",
     "authors": "Islem Saidani and Ali Ouni and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -5171,6 +5201,8 @@
   },
   {
     "id": "messaoud-2019-multi",
+    "pdf": "/resources/pubpdfs/messaoud-2019-multi.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in the International Conference on Knowledge Science, Engineering and Management (KSEM) 2019.",
     "title": "A Multi-label Active Learning Approach for Mobile App User Review Classification",
     "authors": "Montassar Ben Messaoud and Ilyes Jenhani and Nermine Ben Jemaa and Mohamed Wiem Mkaouer",
     "authorNames": [
@@ -5569,6 +5601,8 @@
   },
   {
     "id": "saidani-2019-automated",
+    "pdf": "/resources/pubpdfs/saidani-2019-automated.pdf",
+    "rightsNotice": "Author version (preprint). The definitive version is published in the International Conference on Service-Oriented Computing (ICSOC) 2019.",
     "title": "Towards Automated Microservices Extraction Using Muti-objective Evolutionary Search",
     "authors": "Islem Saidani and Ali Ouni and Mohamed Wiem Mkaouer and Mohamed Aymen Saied",
     "authorNames": [
