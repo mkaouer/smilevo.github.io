@@ -1,16 +1,16 @@
 {
   "source": "RIT Digital Commons repository",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-11",
   "since": "2020-08-26",
   "allTime": {
-    "downloads": 11066,
-    "pageViews": 1743,
+    "downloads": 11214,
+    "pageViews": 1752,
     "countries": 165
   },
   "last30Days": {
-    "downloads": 312,
-    "pageViews": 79,
-    "countries": 48
+    "downloads": 393,
+    "pageViews": 73,
+    "countries": 56
   },
   "topPapers": [
     {
@@ -37,15 +37,15 @@
   "topCountries": [
     {
       "name": "United States",
-      "downloads": 3640
+      "downloads": 3661
     },
     {
       "name": "Brazil",
-      "downloads": 905
+      "downloads": 934
     },
     {
       "name": "China",
-      "downloads": 809
+      "downloads": 811
     },
     {
       "name": "Singapore",
@@ -53,7 +53,669 @@
     },
     {
       "name": "India",
-      "downloads": 362
+      "downloads": 369
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States",
+      "downloads": 3661
+    },
+    {
+      "name": "Brazil",
+      "downloads": 934
+    },
+    {
+      "name": "China",
+      "downloads": 811
+    },
+    {
+      "name": "Singapore",
+      "downloads": 467
+    },
+    {
+      "name": "India",
+      "downloads": 369
+    },
+    {
+      "name": "Canada",
+      "downloads": 351
+    },
+    {
+      "name": "Vietnam",
+      "downloads": 308
+    },
+    {
+      "name": "United Kingdom",
+      "downloads": 277
+    },
+    {
+      "name": "Germany",
+      "downloads": 258
+    },
+    {
+      "name": "Japan",
+      "downloads": 154
+    },
+    {
+      "name": "France",
+      "downloads": 136
+    },
+    {
+      "name": "Hong Kong",
+      "downloads": 128
+    },
+    {
+      "name": "Indonesia",
+      "downloads": 127
+    },
+    {
+      "name": "Mexico",
+      "downloads": 120
+    },
+    {
+      "name": "Netherlands",
+      "downloads": 114
+    },
+    {
+      "name": "Russia",
+      "downloads": 113
+    },
+    {
+      "name": "Philippines",
+      "downloads": 109
+    },
+    {
+      "name": "Saudi Arabia",
+      "downloads": 107
+    },
+    {
+      "name": "Pakistan",
+      "downloads": 98
+    },
+    {
+      "name": "Taiwan",
+      "downloads": 95
+    },
+    {
+      "name": "Argentina",
+      "downloads": 92
+    },
+    {
+      "name": "Bangladesh",
+      "downloads": 89
+    },
+    {
+      "name": "Australia",
+      "downloads": 84
+    },
+    {
+      "name": "Malaysia",
+      "downloads": 77
+    },
+    {
+      "name": "Tunisia",
+      "downloads": 77
+    },
+    {
+      "name": "Spain",
+      "downloads": 75
+    },
+    {
+      "name": "Italy",
+      "downloads": 69
+    },
+    {
+      "name": "South Africa",
+      "downloads": 63
+    },
+    {
+      "name": "Peru",
+      "downloads": 60
+    },
+    {
+      "name": "South Korea",
+      "downloads": 58
+    },
+    {
+      "name": "Thailand",
+      "downloads": 57
+    },
+    {
+      "name": "Ireland",
+      "downloads": 54
+    },
+    {
+      "name": "Chile",
+      "downloads": 52
+    },
+    {
+      "name": "Israel",
+      "downloads": 51
+    },
+    {
+      "name": "Turkey",
+      "downloads": 51
+    },
+    {
+      "name": "Sweden",
+      "downloads": 49
+    },
+    {
+      "name": "Ukraine",
+      "downloads": 49
+    },
+    {
+      "name": "Colombia",
+      "downloads": 48
+    },
+    {
+      "name": "Ecuador",
+      "downloads": 47
+    },
+    {
+      "name": "Iran",
+      "downloads": 45
+    },
+    {
+      "name": "Iraq",
+      "downloads": 44
+    },
+    {
+      "name": "Poland",
+      "downloads": 43
+    },
+    {
+      "name": "Egypt",
+      "downloads": 41
+    },
+    {
+      "name": "Portugal",
+      "downloads": 39
+    },
+    {
+      "name": "Austria",
+      "downloads": 36
+    },
+    {
+      "name": "Finland",
+      "downloads": 33
+    },
+    {
+      "name": "Venezuela",
+      "downloads": 32
+    },
+    {
+      "name": "Morocco",
+      "downloads": 30
+    },
+    {
+      "name": "Nigeria",
+      "downloads": 29
+    },
+    {
+      "name": "Nepal",
+      "downloads": 28
+    },
+    {
+      "name": "Algeria",
+      "downloads": 26
+    },
+    {
+      "name": "Jordan",
+      "downloads": 26
+    },
+    {
+      "name": "Belgium",
+      "downloads": 25
+    },
+    {
+      "name": "Romania",
+      "downloads": 24
+    },
+    {
+      "name": "Switzerland",
+      "downloads": 23
+    },
+    {
+      "name": "Paraguay",
+      "downloads": 23
+    },
+    {
+      "name": "Greece",
+      "downloads": 22
+    },
+    {
+      "name": "Kenya",
+      "downloads": 22
+    },
+    {
+      "name": "New Zealand",
+      "downloads": 21
+    },
+    {
+      "name": "Ethiopia",
+      "downloads": 18
+    },
+    {
+      "name": "Uzbekistan",
+      "downloads": 18
+    },
+    {
+      "name": "Sri Lanka",
+      "downloads": 17
+    },
+    {
+      "name": "Serbia",
+      "downloads": 17
+    },
+    {
+      "name": "United Arab Emirates",
+      "downloads": 16
+    },
+    {
+      "name": "Dominican Republic",
+      "downloads": 15
+    },
+    {
+      "name": "Kazakhstan",
+      "downloads": 15
+    },
+    {
+      "name": "Lithuania",
+      "downloads": 14
+    },
+    {
+      "name": "Libya",
+      "downloads": 14
+    },
+    {
+      "name": "Slovenia",
+      "downloads": 14
+    },
+    {
+      "name": "Tanzania",
+      "downloads": 14
+    },
+    {
+      "name": "Bolivia",
+      "downloads": 13
+    },
+    {
+      "name": "Denmark",
+      "downloads": 13
+    },
+    {
+      "name": "Norway",
+      "downloads": 13
+    },
+    {
+      "name": "Côte d'Ivoire",
+      "downloads": 12
+    },
+    {
+      "name": "Czechia",
+      "downloads": 12
+    },
+    {
+      "name": "Panama",
+      "downloads": 12
+    },
+    {
+      "name": "Bulgaria",
+      "downloads": 11
+    },
+    {
+      "name": "Belarus",
+      "downloads": 11
+    },
+    {
+      "name": "Hungary",
+      "downloads": 11
+    },
+    {
+      "name": "Ghana",
+      "downloads": 10
+    },
+    {
+      "name": "Albania",
+      "downloads": 9
+    },
+    {
+      "name": "Kuwait",
+      "downloads": 9
+    },
+    {
+      "name": "Luxembourg",
+      "downloads": 9
+    },
+    {
+      "name": "Azerbaijan",
+      "downloads": 8
+    },
+    {
+      "name": "Bahrain",
+      "downloads": 8
+    },
+    {
+      "name": "Honduras",
+      "downloads": 8
+    },
+    {
+      "name": "Uruguay",
+      "downloads": 8
+    },
+    {
+      "name": "Costa Rica",
+      "downloads": 7
+    },
+    {
+      "name": "Estonia",
+      "downloads": 7
+    },
+    {
+      "name": "Croatia",
+      "downloads": 7
+    },
+    {
+      "name": "Jamaica",
+      "downloads": 7
+    },
+    {
+      "name": "Moldova",
+      "downloads": 7
+    },
+    {
+      "name": "Georgia",
+      "downloads": 6
+    },
+    {
+      "name": "Kyrgyzstan",
+      "downloads": 6
+    },
+    {
+      "name": "Latvia",
+      "downloads": 6
+    },
+    {
+      "name": "Mongolia",
+      "downloads": 6
+    },
+    {
+      "name": "Nicaragua",
+      "downloads": 6
+    },
+    {
+      "name": "Oman",
+      "downloads": 6
+    },
+    {
+      "name": "Slovakia",
+      "downloads": 6
+    },
+    {
+      "name": "Bahamas",
+      "downloads": 5
+    },
+    {
+      "name": "Republic of the Congo",
+      "downloads": 5
+    },
+    {
+      "name": "Guyana",
+      "downloads": 5
+    },
+    {
+      "name": "Cambodia",
+      "downloads": 5
+    },
+    {
+      "name": "Lebanon",
+      "downloads": 5
+    },
+    {
+      "name": "Madagascar",
+      "downloads": 5
+    },
+    {
+      "name": "Myanmar",
+      "downloads": 5
+    },
+    {
+      "name": "Macao",
+      "downloads": 5
+    },
+    {
+      "name": "Palestine",
+      "downloads": 5
+    },
+    {
+      "name": "Senegal",
+      "downloads": 5
+    },
+    {
+      "name": "Burkina Faso",
+      "downloads": 4
+    },
+    {
+      "name": "Cameroon",
+      "downloads": 4
+    },
+    {
+      "name": "Gambia",
+      "downloads": 4
+    },
+    {
+      "name": "Guatemala",
+      "downloads": 4
+    },
+    {
+      "name": "Iceland",
+      "downloads": 4
+    },
+    {
+      "name": "Laos",
+      "downloads": 4
+    },
+    {
+      "name": "North Macedonia",
+      "downloads": 4
+    },
+    {
+      "name": "Yemen",
+      "downloads": 4
+    },
+    {
+      "name": "Angola",
+      "downloads": 3
+    },
+    {
+      "name": "Curaçao",
+      "downloads": 3
+    },
+    {
+      "name": "Réunion",
+      "downloads": 3
+    },
+    {
+      "name": "Sierra Leone",
+      "downloads": 3
+    },
+    {
+      "name": "Syria",
+      "downloads": 3
+    },
+    {
+      "name": "Timor-Leste",
+      "downloads": 3
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "downloads": 3
+    },
+    {
+      "name": "Uganda",
+      "downloads": 3
+    },
+    {
+      "name": "Zambia",
+      "downloads": 3
+    },
+    {
+      "name": "Armenia",
+      "downloads": 2
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "downloads": 2
+    },
+    {
+      "name": "Benin",
+      "downloads": 2
+    },
+    {
+      "name": "Belize",
+      "downloads": 2
+    },
+    {
+      "name": "Cuba",
+      "downloads": 2
+    },
+    {
+      "name": "French Guiana",
+      "downloads": 2
+    },
+    {
+      "name": "Haiti",
+      "downloads": 2
+    },
+    {
+      "name": "Malta",
+      "downloads": 2
+    },
+    {
+      "name": "Mozambique",
+      "downloads": 2
+    },
+    {
+      "name": "Puerto Rico",
+      "downloads": 2
+    },
+    {
+      "name": "Qatar",
+      "downloads": 2
+    },
+    {
+      "name": "Tajikistan",
+      "downloads": 2
+    },
+    {
+      "name": "Zimbabwe",
+      "downloads": 2
+    },
+    {
+      "name": "Andorra",
+      "downloads": 1
+    },
+    {
+      "name": "Afghanistan",
+      "downloads": 1
+    },
+    {
+      "name": "Barbados",
+      "downloads": 1
+    },
+    {
+      "name": "Brunei",
+      "downloads": 1
+    },
+    {
+      "name": "Botswana",
+      "downloads": 1
+    },
+    {
+      "name": "Cyprus",
+      "downloads": 1
+    },
+    {
+      "name": "Djibouti",
+      "downloads": 1
+    },
+    {
+      "name": "Dominica",
+      "downloads": 1
+    },
+    {
+      "name": "Gabon",
+      "downloads": 1
+    },
+    {
+      "name": "Grenada",
+      "downloads": 1
+    },
+    {
+      "name": "Guinea",
+      "downloads": 1
+    },
+    {
+      "name": "Guadeloupe",
+      "downloads": 1
+    },
+    {
+      "name": "Saint Lucia",
+      "downloads": 1
+    },
+    {
+      "name": "Montenegro",
+      "downloads": 1
+    },
+    {
+      "name": "Mauritania",
+      "downloads": 1
+    },
+    {
+      "name": "Mauritius",
+      "downloads": 1
+    },
+    {
+      "name": "New Caledonia",
+      "downloads": 1
+    },
+    {
+      "name": "Niger",
+      "downloads": 1
+    },
+    {
+      "name": "Rwanda",
+      "downloads": 1
+    },
+    {
+      "name": "Seychelles",
+      "downloads": 1
+    },
+    {
+      "name": "Somalia",
+      "downloads": 1
+    },
+    {
+      "name": "El Salvador",
+      "downloads": 1
+    },
+    {
+      "name": "Eswatini",
+      "downloads": 1
+    },
+    {
+      "name": "Saint Vincent and the Grenadines",
+      "downloads": 1
+    },
+    {
+      "name": "Samoa",
+      "downloads": 1
+    },
+    {
+      "name": "Mayotte",
+      "downloads": 1
     }
   ]
 }
