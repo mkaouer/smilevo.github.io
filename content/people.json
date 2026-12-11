@@ -1945,6 +1945,7 @@
     "role": "Software Engineer",
     "status": "alumni",
     "priority": 5,
+    "image": "/resources/headshots/ryan-gillie.jpg",
     "topics": [
       "Software testing",
       "Test smells"
