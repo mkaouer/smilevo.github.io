@@ -2010,6 +2010,7 @@
     "role": "Software Engineering Undergraduate",
     "status": "alumni",
     "priority": 5,
+    "image": "/resources/headshots/spencer-stissi.jpg",
     "topics": [
       "Software testing",
       "Test smells"
