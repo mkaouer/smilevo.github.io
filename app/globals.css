@@ -1843,3 +1843,9 @@ h2 + .news-item {
   border-radius: 2px;
   vertical-align: -1px;
 }
+.world-map .dot {
+  fill: #00274c;
+  fill-opacity: 0.85;
+  stroke: #fff;
+  stroke-width: 1;
+}

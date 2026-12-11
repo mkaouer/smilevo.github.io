@@ -25,7 +25,16 @@ export default function PublicationTimeline({ papers }) {
         className="timeline-svg"
       >
         <title id="timeline-title">Publications per year, by type</title>
-        <desc id="timeline-desc">{rows.map((r) => `${r.year}: ${r.total}`).join('; ')}</desc>
+        <desc id="timeline-desc">
+          {rows
+            .map(
+              (r) =>
+                `${r.year}: ${r.total} (${TYPE_ORDER.filter((t) => r.counts[t])
+                  .map((t) => `${r.counts[t]} ${TYPE_LABEL[t].toLowerCase()}`)
+                  .join(', ')})`,
+            )
+            .join('; ')}
+        </desc>
         {ticks.map((v) => (
           <g key={v}>
             <line x1={M.left} x2={W - M.right} y1={y(v)} y2={y(v)} className="timeline-grid" />

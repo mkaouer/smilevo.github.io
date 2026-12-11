@@ -24,6 +24,10 @@ export default function WorldMap({ countries }) {
   ]
     .filter((c) => byName.has(c.name) && c.x != null && byName.get(c.name) >= BUBBLE_MIN)
     .map((c) => ({ name: c.name, x: c.x, y: c.y, n: byName.get(c.name) }));
+  // Small places with no outline on the map (extras) get a small dot at their location.
+  const dots = worldMap.extras
+    .filter((c) => byName.has(c.name) && byName.get(c.name) < BUBBLE_MIN)
+    .map((c) => ({ name: c.name, x: c.x, y: c.y, n: byName.get(c.name) }));
   const radius = (n) => 8 + 14 * Math.sqrt(n / max);
   return (
     <figure className="world-map">
@@ -43,6 +47,11 @@ export default function WorldMap({ countries }) {
           })}
         </g>
         <g>
+          {dots.map((d) => (
+            <circle key={d.name} cx={d.x} cy={d.y} r="3.5" className="dot">
+              <title>{`${d.name}: ${fmt(d.n)} downloads`}</title>
+            </circle>
+          ))}
           {bubbles.map((b) => (
             <g key={b.name} className="bubble">
               <circle cx={b.x} cy={b.y} r={radius(b.n)} />
