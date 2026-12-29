@@ -2,46 +2,83 @@ import { funding, safeUrl } from '@/lib/content';
 import PageHeading from '@/components/page-heading';
 export const metadata = {
   title: 'Funding',
-  description: 'Externally funded research awards.',
+  description: 'Externally funded research awards and acknowledgment of research support.',
   alternates: { canonical: '/funding/' },
 };
 const money = (n) => `$${n.toLocaleString('en-US')}`;
-function Awards({ rows }) {
-  return rows.map((f) => (
-    <article className="news-item" key={f.id} id={f.id}>
-      <span className="event-date">{f.period}</span>
-      <div className="prose">
-        <h3 className="award-title">
-          {safeUrl(f.url) ? <a href={safeUrl(f.url)}>{f.title}</a> : f.title}
-        </h3>
-        <p>
-          {f.sponsor} · {money(f.amount)} · {f.role}
-        </p>
-      </div>
-    </article>
-  ));
+
+// Group awards by sponsor. NSF comes first, then the others by their most recent award.
+function groupBySponsor(rows) {
+  const groups = new Map();
+  for (const f of rows) {
+    if (!groups.has(f.sponsor)) groups.set(f.sponsor, []);
+    groups.get(f.sponsor).push(f);
+  }
+  const list = [...groups.entries()].map(([sponsor, items]) => ({
+    sponsor,
+    items: items.sort((a, b) => b.start - a.start),
+  }));
+  return list.sort((a, b) => {
+    if (a.sponsor === 'NSF') return -1;
+    if (b.sponsor === 'NSF') return 1;
+    return b.items[0].start - a.items[0].start;
+  });
 }
+
 export default function Funding() {
-  const active = funding.filter((f) => f.status === 'active');
-  const completed = funding.filter((f) => f.status === 'completed');
+  const groups = groupBySponsor(funding);
   return (
     <>
-      <PageHeading title="Funding">
-        Externally funded research awards. Amounts are the total award; the role is Mohamed Wiem
-        Mkaouer’s role on the project.
-      </PageHeading>
-      {active.length > 0 && (
-        <section className="section" id="current">
-          <h2>Current awards</h2>
-          <Awards rows={active} />
-        </section>
-      )}
-      {completed.length > 0 && (
-        <section className="section" id="past">
-          <h2>Past awards</h2>
-          <Awards rows={completed} />
-        </section>
-      )}
+      <PageHeading title="Funding" />
+      <section className="section funding-ack" id="acknowledgment">
+        <h2>Acknowledgment</h2>
+        <p>
+          We gratefully acknowledge the support of the U.S.{' '}
+          <a href="https://www.nsf.gov/">National Science Foundation (NSF)</a> and of the{' '}
+          <a href="https://www.rit.edu/">Rochester Institute of Technology (RIT)</a> for the
+          research described on this site.
+        </p>
+      </section>
+      <section className="section" id="awards">
+        {groups.map(({ sponsor, items }) => (
+          <div className="funding-group" key={sponsor}>
+            {items.map((f) => (
+              <article className="funding-item" key={f.id} id={f.id}>
+                <p className="funding-agency">
+                  {sponsor}
+                  <span className={`funding-status funding-${f.status}`}>
+                    {f.status === 'active' ? 'Active' : 'Completed'}
+                  </span>
+                </p>
+                <h2 className="funding-title">
+                  {safeUrl(f.url) ? <a href={safeUrl(f.url)}>{f.title}</a> : f.title}
+                </h2>
+                <dl className="funding-facts">
+                  <div>
+                    <dt>Role</dt>
+                    <dd>{f.role}</dd>
+                  </div>
+                  <div>
+                    <dt>Award Period</dt>
+                    <dd>{f.period}</dd>
+                  </div>
+                  <div>
+                    <dt>Award Amount</dt>
+                    <dd>{money(f.amount)}</dd>
+                  </div>
+                </dl>
+              </article>
+            ))}
+          </div>
+        ))}
+      </section>
+      <section className="section funding-thanks" id="research-support">
+        <p>
+          <strong>Research Support.</strong> We thank our sponsors, collaborators and students for
+          making this work possible. Amounts are the total award; the role is Mohamed Wiem Mkaouer’s
+          role on the project.
+        </p>
+      </section>
     </>
   );
 }
