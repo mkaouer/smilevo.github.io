@@ -5,6 +5,11 @@ export const metadata = {
   description: 'Externally funded research awards and acknowledgment of research support.',
   alternates: { canonical: '/funding/' },
 };
+const sponsorLogos = {
+  NSF: { src: '/images/sponsors/nsf.svg', alt: 'NSF logo', height: 40 },
+  RIT: { src: '/images/sponsors/rit.svg', alt: 'RIT logo', height: 22 },
+};
+const logoFor = (sponsor) => sponsorLogos[sponsor.startsWith('RIT') ? 'RIT' : sponsor];
 const money = (n) => `$${n.toLocaleString('en-US')}`;
 
 // Group awards by sponsor. NSF comes first, then the others by their most recent award.
@@ -61,6 +66,14 @@ export default function Funding() {
           <div className="funding-group" key={sponsor}>
             {items.map((f) => (
               <article className="funding-item" key={f.id} id={f.id}>
+                {logoFor(sponsor) && (
+                  <img
+                    className="funding-logo"
+                    src={logoFor(sponsor).src}
+                    alt={logoFor(sponsor).alt}
+                    height={logoFor(sponsor).height}
+                  />
+                )}
                 <p className="funding-agency">
                   {sponsor}
                   <span className={`funding-status funding-${f.status}`}>
