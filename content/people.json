@@ -2164,5 +2164,95 @@
       "Software Testing and Debugging",
       "Scientific Computing and Data Management"
     ]
+  },
+  {
+    "id": "utkarsh-avadhut-dabholkar",
+    "name": "Utkarsh Avadhut Dabholkar",
+    "role": "Alumnus",
+    "status": "alumni",
+    "priority": 5,
+    "topics": [
+      "Data Science",
+      "Software Engineering"
+    ],
+    "education": [
+      {
+        "degree": "MS in Data Science (Capstone)",
+        "institution": "Rochester Institute of Technology",
+        "years": "2023-2025"
+      }
+    ]
+  },
+  {
+    "id": "eashan-joshi",
+    "name": "Eashan Joshi",
+    "role": "Alumnus",
+    "status": "alumni",
+    "priority": 5,
+    "topics": [
+      "Data Science",
+      "Software Engineering"
+    ],
+    "education": [
+      {
+        "degree": "MS in Data Science (Capstone)",
+        "institution": "Rochester Institute of Technology",
+        "years": "2023-2025"
+      }
+    ]
+  },
+  {
+    "id": "nikhil-harkangi",
+    "name": "Nikhil Harkangi",
+    "role": "Alumnus",
+    "status": "alumni",
+    "priority": 5,
+    "topics": [
+      "Data Science",
+      "Software Engineering"
+    ],
+    "education": [
+      {
+        "degree": "MS in Data Science (Capstone)",
+        "institution": "Rochester Institute of Technology",
+        "years": "2024-2025"
+      }
+    ]
+  },
+  {
+    "id": "abriti-das",
+    "name": "Abriti Das",
+    "role": "Alumnus",
+    "status": "alumni",
+    "priority": 5,
+    "topics": [
+      "Data Science",
+      "Software Engineering"
+    ],
+    "education": [
+      {
+        "degree": "MS in Data Science (Capstone)",
+        "institution": "Rochester Institute of Technology",
+        "years": "2025"
+      }
+    ]
+  },
+  {
+    "id": "neha-vanjara",
+    "name": "Neha Vanjara",
+    "role": "Alumnus",
+    "status": "alumni",
+    "priority": 5,
+    "topics": [
+      "Data Science",
+      "Software Engineering"
+    ],
+    "education": [
+      {
+        "degree": "MS in Data Science (Capstone)",
+        "institution": "Rochester Institute of Technology",
+        "years": "2024"
+      }
+    ]
   }
 ]
