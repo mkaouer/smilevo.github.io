@@ -2228,6 +2228,7 @@
     "role": "Alumnus",
     "status": "alumni",
     "priority": 5,
+    "image": "/resources/headshots/abriti-das.jpg",
     "topics": [
       "Data Science",
       "Software Engineering"
