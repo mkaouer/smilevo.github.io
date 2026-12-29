@@ -2190,6 +2190,7 @@
     "role": "Alumnus",
     "status": "alumni",
     "priority": 5,
+    "image": "/resources/headshots/eashan-joshi.jpg",
     "topics": [
       "Data Science",
       "Software Engineering"
