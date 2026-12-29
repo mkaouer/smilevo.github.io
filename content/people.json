@@ -2246,6 +2246,7 @@
     "role": "Alumnus",
     "status": "alumni",
     "priority": 5,
+    "image": "/resources/headshots/neha-vanjara.jpg",
     "topics": [
       "Data Science",
       "Software Engineering"
