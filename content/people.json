@@ -2208,6 +2208,7 @@
     "role": "Alumnus",
     "status": "alumni",
     "priority": 5,
+    "image": "/resources/headshots/nikhil-harkangi.jpg",
     "topics": [
       "Data Science",
       "Software Engineering"
