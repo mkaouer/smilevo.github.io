@@ -2164,5 +2164,100 @@
       "Software Testing and Debugging",
       "Scientific Computing and Data Management"
     ]
+  },
+  {
+    "id": "utkarsh-avadhut-dabholkar",
+    "name": "Utkarsh Avadhut Dabholkar",
+    "role": "Alumnus",
+    "status": "alumni",
+    "priority": 5,
+    "image": "/resources/headshots/utkarsh-avadhut-dabholkar.jpg",
+    "topics": [
+      "Data Science",
+      "Software Engineering"
+    ],
+    "education": [
+      {
+        "degree": "MS in Data Science (Capstone)",
+        "institution": "Rochester Institute of Technology",
+        "years": "2023-2025"
+      }
+    ]
+  },
+  {
+    "id": "eashan-joshi",
+    "name": "Eashan Joshi",
+    "role": "Alumnus",
+    "status": "alumni",
+    "priority": 5,
+    "image": "/resources/headshots/eashan-joshi.jpg",
+    "topics": [
+      "Data Science",
+      "Software Engineering"
+    ],
+    "education": [
+      {
+        "degree": "MS in Data Science (Capstone)",
+        "institution": "Rochester Institute of Technology",
+        "years": "2023-2025"
+      }
+    ]
+  },
+  {
+    "id": "nikhil-harkangi",
+    "name": "Nikhil Harkangi",
+    "role": "Alumnus",
+    "status": "alumni",
+    "priority": 5,
+    "image": "/resources/headshots/nikhil-harkangi.jpg",
+    "topics": [
+      "Data Science",
+      "Software Engineering"
+    ],
+    "education": [
+      {
+        "degree": "MS in Data Science (Capstone)",
+        "institution": "Rochester Institute of Technology",
+        "years": "2024-2025"
+      }
+    ]
+  },
+  {
+    "id": "abriti-das",
+    "name": "Abriti Das",
+    "role": "Alumnus",
+    "status": "alumni",
+    "priority": 5,
+    "image": "/resources/headshots/abriti-das.jpg",
+    "topics": [
+      "Data Science",
+      "Software Engineering"
+    ],
+    "education": [
+      {
+        "degree": "MS in Data Science (Capstone)",
+        "institution": "Rochester Institute of Technology",
+        "years": "2025"
+      }
+    ]
+  },
+  {
+    "id": "neha-vanjara",
+    "name": "Neha Vanjara",
+    "role": "Alumnus",
+    "status": "alumni",
+    "priority": 5,
+    "image": "/resources/headshots/neha-vanjara.jpg",
+    "topics": [
+      "Data Science",
+      "Software Engineering"
+    ],
+    "education": [
+      {
+        "degree": "MS in Data Science (Capstone)",
+        "institution": "Rochester Institute of Technology",
+        "years": "2024"
+      }
+    ]
   }
 ]
