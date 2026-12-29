@@ -34,9 +34,26 @@ export default function Funding() {
         <h2>Acknowledgment</h2>
         <p>
           We gratefully acknowledge the support of the U.S.{' '}
-          <a href="https://www.nsf.gov/">National Science Foundation (NSF)</a> and of the{' '}
+          <a href="https://www.nsf.gov/">National Science Foundation (NSF)</a>, the{' '}
+          <a href="https://umflint.edu/">University of Michigan-Flint</a> and the{' '}
           <a href="https://www.rit.edu/">Rochester Institute of Technology (RIT)</a> for the
           research described on this site.
+        </p>
+        <p className="funding-logos">
+          <a href="https://www.nsf.gov/">
+            <img
+              src="/images/sponsors/nsf.svg"
+              alt="National Science Foundation (NSF) logo"
+              height="72"
+            />
+          </a>
+          <a href="https://www.rit.edu/">
+            <img
+              src="/images/sponsors/rit.svg"
+              alt="Rochester Institute of Technology (RIT) logo"
+              height="44"
+            />
+          </a>
         </p>
       </section>
       <section className="section" id="awards">

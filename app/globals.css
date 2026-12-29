@@ -1941,6 +1941,18 @@ h2 + .news-item {
 .funding-ack p {
   max-width: 62ch;
 }
+.funding-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 28px 36px;
+  margin-top: 18px;
+}
+.funding-logos img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+}
 .funding-item {
   padding: 22px 0;
   border-top: 1px solid var(--divider-color, #e1e6ec);
