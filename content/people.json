@@ -2259,5 +2259,158 @@
         "years": "2024"
       }
     ]
+  },
+  {
+    "id": "bhargav-sandeep-mishal",
+    "name": "Bhargav Sandeep Mishal",
+    "role": "Alumnus",
+    "status": "alumni",
+    "priority": 5,
+    "topics": [
+      "Software Engineering"
+    ],
+    "education": [
+      {
+        "degree": "Master's Capstone",
+        "institution": "Rochester Institute of Technology",
+        "years": "2024"
+      }
+    ]
+  },
+  {
+    "id": "divya-dilip-hinge",
+    "name": "Divya Dilip Hinge",
+    "role": "Alumnus",
+    "status": "alumni",
+    "priority": 5,
+    "topics": [
+      "Software Engineering"
+    ],
+    "education": [
+      {
+        "degree": "Master's Capstone",
+        "institution": "Rochester Institute of Technology",
+        "years": "2024"
+      }
+    ]
+  },
+  {
+    "id": "soham-sanjay-deo",
+    "name": "Soham Sanjay Deo",
+    "role": "Alumnus",
+    "status": "alumni",
+    "priority": 5,
+    "topics": [
+      "Software Engineering"
+    ],
+    "education": [
+      {
+        "degree": "Master's Capstone",
+        "institution": "Rochester Institute of Technology",
+        "years": "2024"
+      }
+    ]
+  },
+  {
+    "id": "parinay-karande",
+    "name": "Parinay Karande",
+    "role": "Alumnus",
+    "status": "alumni",
+    "priority": 5,
+    "topics": [
+      "Software Engineering"
+    ],
+    "education": [
+      {
+        "degree": "Master's Capstone",
+        "institution": "Rochester Institute of Technology",
+        "years": "2024-2025"
+      }
+    ]
+  },
+  {
+    "id": "sushant-sanjay-borse",
+    "name": "Sushant Sanjay Borse",
+    "role": "Alumnus",
+    "status": "alumni",
+    "priority": 5,
+    "topics": [
+      "Software Engineering"
+    ],
+    "education": [
+      {
+        "degree": "Master's Capstone",
+        "institution": "Rochester Institute of Technology",
+        "years": "2024"
+      }
+    ]
+  },
+  {
+    "id": "addl-tariq",
+    "name": "Addl Tariq",
+    "role": "Alumnus",
+    "status": "alumni",
+    "priority": 5,
+    "topics": [
+      "Software Engineering"
+    ],
+    "education": [
+      {
+        "degree": "Master's Capstone",
+        "institution": "Rochester Institute of Technology",
+        "years": "2023-2024"
+      }
+    ]
+  },
+  {
+    "id": "zoe-detrani",
+    "name": "Zoe DeTrani",
+    "role": "Alumnus",
+    "status": "alumni",
+    "priority": 5,
+    "topics": [
+      "Software Engineering"
+    ],
+    "education": [
+      {
+        "degree": "Master's Capstone",
+        "institution": "Rochester Institute of Technology",
+        "years": "2024"
+      }
+    ]
+  },
+  {
+    "id": "omkar-sandip-chavan",
+    "name": "Omkar Sandip Chavan",
+    "role": "Alumnus",
+    "status": "alumni",
+    "priority": 5,
+    "topics": [
+      "Software Engineering"
+    ],
+    "education": [
+      {
+        "degree": "Master's Capstone",
+        "institution": "Rochester Institute of Technology",
+        "years": "2024"
+      }
+    ]
+  },
+  {
+    "id": "tyler-borrelli",
+    "name": "Tyler Borrelli",
+    "role": "Alumnus",
+    "status": "alumni",
+    "priority": 5,
+    "topics": [
+      "Software Engineering"
+    ],
+    "education": [
+      {
+        "degree": "Master's Capstone",
+        "institution": "Rochester Institute of Technology",
+        "years": "2023"
+      }
+    ]
   }
 ]
