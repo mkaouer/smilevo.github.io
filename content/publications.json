@@ -472,6 +472,39 @@
     ]
   },
   {
+    "id": "khanvilkar-2025-automated",
+    "pdf": "/resources/pubpdfs/khanvilkar-2025-automated.pdf",
+    "rightsNotice": "© 2025 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.",
+    "title": "Automated Identification of Machine Learning Technical Debt Code Comments",
+    "authors": "Omkar Khanvilkar and Mohamed Wiem Mkaouer and Eman Abdullah AlOmar and Abdelrahman ElSaid and Amal Chaaben and Mohamed Touati",
+    "authorNames": [
+      "Omkar Khanvilkar",
+      "Mohamed Wiem Mkaouer",
+      "Eman Abdullah AlOmar",
+      "Abdelrahman ElSaid",
+      "Amal Chaaben",
+      "Mohamed Touati"
+    ],
+    "year": 2025,
+    "type": "conference",
+    "venue": "IC_ETC 2025",
+    "personIds": [
+      "omkar-khanvilkar",
+      "mohamed-wiem-mkaouer",
+      "eman-abdullah-alomar"
+    ],
+    "doi": "10.1109/ic_etc65981.2025.11141122",
+    "publisher": "IEEE",
+    "keywords": [
+      "technical debt",
+      "machine learning",
+      "code comments",
+      "self-admitted technical debt",
+      "software quality"
+    ],
+    "description": "The rapid integration of machine learning (ML) systems within software projects introduces complex maintenance challenges known as Machine Learning Technical Debt (MLTD). Identifying and managing this technical debt is crucial for the sustainability and efficiency of ML systems. This paper presents a novel framework that leverages natural language processing techniques to detect MLTD types using comments written in the source code. Specifically, the spacy library’s textcat multilabel pipeline is employed to train a multi-label classification model designed to automatically classify code comments into distinct categories of MLTD, such as “data debt,” “model debt,” “configuration debt,” and “environment debt.” The dataset includes thousands of manually annotated comments from several largescale ML repositories, offering a diverse and comprehensive basis for training and testing the classifier. The approach is detailed through the processes involved in the preprocessing of the comment text, feature extraction, and the selection of appropriate model parameters. Challenges associated with working with sparse and domain-specific language typical of code comments are also discussed. Evaluation metrics show that the classifier achieves robust accuracy and precision across different types of MLTD, providing developers and project managers with a practical tool for early detection and management of MLTD. By automating the identification of technical debt through code comments, this method not only enhances the maintainability of ML projects but also enriches the practices surrounding documentation and proactive debt management in the field of machine learning."
+  },
+  {
     "id": "alanqari-2025-assessing",
     "pdf": "/resources/pubpdfs/alanqari-2025-assessing.pdf",
     "rightsNotice": "© 2025 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.",
