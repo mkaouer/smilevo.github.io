@@ -2171,6 +2171,7 @@
     "role": "Alumnus",
     "status": "alumni",
     "priority": 5,
+    "image": "/resources/headshots/utkarsh-avadhut-dabholkar.jpg",
     "topics": [
       "Data Science",
       "Software Engineering"
