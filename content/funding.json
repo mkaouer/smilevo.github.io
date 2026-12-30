@@ -58,5 +58,55 @@
     "start": 2017,
     "amount": 5000,
     "status": "completed"
+  },
+  {
+    "id": "umd-umf-collaborative-ai-teammates",
+    "title": "From AI Assistance to AI Teammates: Rethinking Learning and Skill Development in the Age of Generative AI",
+    "sponsor": "UM-Dearborn – UM-Flint Collaborative Research Grants",
+    "role": "Co-PI",
+    "period": "Sep 2026 – Aug 2027",
+    "start": 2026,
+    "amount": 29972,
+    "status": "active"
+  },
+  {
+    "id": "aiim-empowering-research-with-ai",
+    "title": "Empowering Research with AI Award: Just-in-Time Code Duplicates Extraction with AntiCopyPaster",
+    "sponsor": "AI Institutes at Michigan (AIIM)",
+    "role": "PI",
+    "period": "2026",
+    "start": 2026,
+    "amount": 1000,
+    "status": "completed"
+  },
+  {
+    "id": "umf-mwin-innovation-funding",
+    "title": "MWIN Faculty Innovation Fellowship and OEDCE Innovation Funding",
+    "sponsor": "UM-Flint MWIN / Office of Economic Development",
+    "role": "Faculty Innovation Fellow",
+    "period": "2026",
+    "start": 2026,
+    "amount": 10000,
+    "status": "completed"
+  },
+  {
+    "id": "umf-urop-ai-agent-skills",
+    "title": "UROP: Mining the Maintenance and Trustworthiness of AI-Agent Skills",
+    "sponsor": "UM-Flint UROP",
+    "role": "Faculty Sponsor",
+    "period": "Fall 2026",
+    "start": 2026,
+    "amount": 1000,
+    "status": "active"
+  },
+  {
+    "id": "umf-urop-student-agency",
+    "title": "UROP: Preserving Student Agency When Learning with Coding Agents",
+    "sponsor": "UM-Flint UROP",
+    "role": "Faculty Sponsor",
+    "period": "Fall 2026",
+    "start": 2026,
+    "amount": 1000,
+    "status": "active"
   }
 ]
