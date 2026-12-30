@@ -5,6 +5,11 @@ export const metadata = {
   description: 'Externally funded research awards and acknowledgment of research support.',
   alternates: { canonical: '/funding/' },
 };
+const sponsorLogos = {
+  NSF: { src: '/images/sponsors/nsf.svg', alt: 'NSF logo', height: 40 },
+  RIT: { src: '/images/sponsors/rit.svg', alt: 'RIT logo', height: 22 },
+};
+const logoFor = (sponsor) => sponsorLogos[sponsor.startsWith('RIT') ? 'RIT' : sponsor];
 const money = (n) => `$${n.toLocaleString('en-US')}`;
 
 // Group awards by sponsor. NSF comes first, then the others by their most recent award.
@@ -34,9 +39,26 @@ export default function Funding() {
         <h2>Acknowledgment</h2>
         <p>
           We gratefully acknowledge the support of the U.S.{' '}
-          <a href="https://www.nsf.gov/">National Science Foundation (NSF)</a> and of the{' '}
+          <a href="https://www.nsf.gov/">National Science Foundation (NSF)</a>, the{' '}
+          <a href="https://umflint.edu/">University of Michigan-Flint</a> and the{' '}
           <a href="https://www.rit.edu/">Rochester Institute of Technology (RIT)</a> for the
           research described on this site.
+        </p>
+        <p className="funding-logos">
+          <a href="https://www.nsf.gov/">
+            <img
+              src="/images/sponsors/nsf.svg"
+              alt="National Science Foundation (NSF) logo"
+              height="72"
+            />
+          </a>
+          <a href="https://www.rit.edu/">
+            <img
+              src="/images/sponsors/rit.svg"
+              alt="Rochester Institute of Technology (RIT) logo"
+              height="44"
+            />
+          </a>
         </p>
       </section>
       <section className="section" id="awards">
@@ -44,6 +66,14 @@ export default function Funding() {
           <div className="funding-group" key={sponsor}>
             {items.map((f) => (
               <article className="funding-item" key={f.id} id={f.id}>
+                {logoFor(sponsor) && (
+                  <img
+                    className="funding-logo"
+                    src={logoFor(sponsor).src}
+                    alt={logoFor(sponsor).alt}
+                    height={logoFor(sponsor).height}
+                  />
+                )}
                 <p className="funding-agency">
                   {sponsor}
                   <span className={`funding-status funding-${f.status}`}>

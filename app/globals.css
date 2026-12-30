@@ -1941,6 +1941,18 @@ h2 + .news-item {
 .funding-ack p {
   max-width: 62ch;
 }
+.funding-logos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 28px 36px;
+  margin-top: 18px;
+}
+.funding-logos img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+}
 .funding-item {
   padding: 22px 0;
   border-top: 1px solid var(--divider-color, #e1e6ec);
@@ -1948,6 +1960,11 @@ h2 + .news-item {
 .funding-group:first-child .funding-item:first-child {
   border-top: 0;
   padding-top: 4px;
+}
+.funding-logo {
+  display: block;
+  width: auto;
+  margin: 0 0 10px;
 }
 .funding-agency {
   margin: 0 0 4px;
