@@ -2,7 +2,16 @@ import PersonPhoto from '@/components/person-photo';
 import HeroNetwork from '@/components/hero-network';
 import ReactMarkdown from 'react-markdown';
 import Link from 'next/link';
-import { papers, people, sponsors, pageContent, awards, news, socialPosts } from '@/lib/content';
+import {
+  papers,
+  people,
+  sponsors,
+  pageContent,
+  awards,
+  news,
+  socialPosts,
+  funding,
+} from '@/lib/content';
 import SocialCarousel from '@/components/social-carousel';
 import { CAROUSEL_COUNT } from '@/lib/social.mjs';
 import {
@@ -14,9 +23,14 @@ import PaperCard from '@/components/paper-card';
 import EventDate from '@/components/event-date';
 import NewsList from '@/components/news-list';
 export const metadata = { alternates: { canonical: '/' } };
+const money = (n) => `$${n.toLocaleString('en-US')}`;
 export default function Home() {
   const selected = latestAwardPapers(papers, awards);
   const peopleAwards = groupAwardsByRecipient(latestPeopleAwards(awards), people);
+  const activeFunding = funding.filter((f) => f.status === 'active');
+  const fundingHighlights = [...activeFunding.filter((f) => f.amount >= 10000)]
+    .sort((a, b) => b.amount - a.amount)
+    .slice(0, 5);
   return (
     <div className="home-page">
       <header className="hero" id="home">
@@ -138,6 +152,30 @@ export default function Home() {
               <PaperCard key={p.id} paper={p} featured headingLevel={3} />
             ))}
           </div>
+        </section>
+      )}
+      {fundingHighlights.length > 0 && (
+        <section className="section highlight-group" id="funding" aria-labelledby="funding-heading">
+          <div className="section-heading">
+            <h2 id="funding-heading">Research funding</h2>
+            <Link href="/funding/">See all funding</Link>
+          </div>
+          <p className="funding-summary">
+            {funding.length} awards from NSF, the University of Michigan and RIT, of which{' '}
+            {activeFunding.length} are active.
+          </p>
+          <ul className="funding-highlights">
+            {fundingHighlights.map((f) => (
+              <li key={f.id}>
+                <p className="funding-highlight-title">
+                  <Link href={`/funding/#${f.id}`}>{f.title}</Link>
+                </p>
+                <p className="funding-highlight-meta">
+                  {f.sponsor} · {f.role} · {f.period} · {money(f.amount)}
+                </p>
+              </li>
+            ))}
+          </ul>
         </section>
       )}
       <section className="section" id="publications">
