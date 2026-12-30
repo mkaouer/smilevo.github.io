@@ -1,6 +1,7 @@
 [
   {
     "id": "software-unit-test-smells",
+    "highlight": true,
     "title": "Software Unit Test Smells",
     "area": "Automated Software Engineering",
     "description": "Unit test code, just like regular/production source code, is subject to bad programming practices, known also as anti-patterns, defects and smells. Smells, being symptoms of bad design or implementation decisions, has been proven to be responsible for decreasing the quality of software systems from various aspects, such as making it harder to understand, more complex to maintain, and more prone to errors and bugs. Test smells are defined as bad programming practices in unit test code (such as how test cases are organized, implemented and interact with each other) that indicate potential design problems in the test source code. The objective of this project is to educate developers on the types of unit testing smells that developers typically introduce or encounter when writing unit tests. To this extent, this site provides definitions (along with examples) of unit test smells and an open-source tool to detect the different smell types in the source code.",
@@ -35,6 +36,7 @@
   },
   {
     "id": "library-migration",
+    "highlight": true,
     "title": "Library Migration",
     "area": "Automated Software Engineering",
     "description": "Modern software systems rely heavily on third-party library functionality as a mean to save time, reduce implementation costs, and increase their software quality when offering rich, robust and up-to-date features. However, as software systems evolve frequently, the need for better services and more secure, reliable and quality functionalities causes developers to often replace their old libraries with more recent ones. This process of replacing a library with a different one, while preserving the same functionality, is known as library migration. Learn more about evolution migration that happened over year of development. We track library migration in around 321k open source projects",
