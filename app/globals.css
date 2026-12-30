@@ -1998,3 +1998,30 @@ h2 + .news-item {
   border-top: 1px solid var(--divider-color, #e1e6ec);
   padding-top: 18px;
 }
+
+/* Home funding summary */
+.funding-summary {
+  margin: 0 0 14px;
+  color: var(--muted);
+}
+.funding-highlights {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.funding-highlights li {
+  padding: 12px 0;
+  border-top: 1px solid var(--divider-color, #e1e6ec);
+}
+.funding-highlights li:first-child {
+  border-top: 0;
+}
+.funding-highlight-title {
+  margin: 0 0 2px;
+  font-weight: 600;
+}
+.funding-highlight-meta {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+}
