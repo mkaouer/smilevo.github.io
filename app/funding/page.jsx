@@ -7,6 +7,11 @@ export const metadata = {
 };
 const sponsorLogos = {
   NSF: { src: '/images/sponsors/nsf.svg', alt: 'NSF logo', height: 40 },
+  UMD: {
+    src: '/images/sponsors/umdearborn.png',
+    alt: 'University of Michigan-Dearborn logo',
+    height: 48,
+  },
   RIT: { src: '/images/sponsors/rit.svg', alt: 'RIT logo', height: 22 },
   UMF: {
     src: '/images/sponsors/umflint.png',
@@ -14,10 +19,13 @@ const sponsorLogos = {
     height: 48,
   },
 };
-const logoFor = (sponsor) => {
-  if (sponsor.startsWith('RIT')) return sponsorLogos.RIT;
-  if (sponsor.includes('UM-Flint')) return sponsorLogos.UMF;
-  return sponsorLogos[sponsor];
+const logosFor = (sponsor) => {
+  if (sponsor.startsWith('RIT')) return [sponsorLogos.RIT];
+  const logos = [];
+  if (sponsor.includes('UM-Dearborn')) logos.push(sponsorLogos.UMD);
+  if (sponsor.includes('UM-Flint')) logos.push(sponsorLogos.UMF);
+  if (logos.length) return logos;
+  return sponsorLogos[sponsor] ? [sponsorLogos[sponsor]] : [];
 };
 const money = (n) => `$${n.toLocaleString('en-US')}`;
 
@@ -82,13 +90,18 @@ export default function Funding() {
           <div className="funding-group" key={sponsor}>
             {items.map((f) => (
               <article className="funding-item" key={f.id} id={f.id}>
-                {logoFor(sponsor) && (
-                  <img
-                    className="funding-logo"
-                    src={logoFor(sponsor).src}
-                    alt={logoFor(sponsor).alt}
-                    height={logoFor(sponsor).height}
-                  />
+                {logosFor(sponsor).length > 0 && (
+                  <div className="funding-logo-row">
+                    {logosFor(sponsor).map((logo) => (
+                      <img
+                        key={logo.src}
+                        className="funding-logo"
+                        src={logo.src}
+                        alt={logo.alt}
+                        height={logo.height}
+                      />
+                    ))}
+                  </div>
                 )}
                 <p className="funding-agency">
                   {sponsor}
