@@ -8,8 +8,17 @@ export const metadata = {
 const sponsorLogos = {
   NSF: { src: '/images/sponsors/nsf.svg', alt: 'NSF logo', height: 40 },
   RIT: { src: '/images/sponsors/rit.svg', alt: 'RIT logo', height: 22 },
+  UMF: {
+    src: '/images/sponsors/umflint.png',
+    alt: 'University of Michigan-Flint logo',
+    height: 48,
+  },
 };
-const logoFor = (sponsor) => sponsorLogos[sponsor.startsWith('RIT') ? 'RIT' : sponsor];
+const logoFor = (sponsor) => {
+  if (sponsor.startsWith('RIT')) return sponsorLogos.RIT;
+  if (sponsor.includes('UM-Flint')) return sponsorLogos.UMF;
+  return sponsorLogos[sponsor];
+};
 const money = (n) => `$${n.toLocaleString('en-US')}`;
 
 // Group awards by sponsor. NSF comes first, then the others by their most recent award.
@@ -49,6 +58,13 @@ export default function Funding() {
             <img
               src="/images/sponsors/nsf.svg"
               alt="National Science Foundation (NSF) logo"
+              height="72"
+            />
+          </a>
+          <a href="https://umflint.edu/">
+            <img
+              src="/images/sponsors/umflint.png"
+              alt="University of Michigan-Flint logo"
               height="72"
             />
           </a>
