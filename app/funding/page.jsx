@@ -18,12 +18,18 @@ const sponsorLogos = {
     alt: 'University of Michigan-Flint logo',
     height: 48,
   },
+  AIIM: {
+    src: '/images/sponsors/aiim.png',
+    alt: 'AI Institutes at Michigan logo',
+    height: 56,
+  },
 };
 const logosFor = (sponsor) => {
   if (sponsor.startsWith('RIT')) return [sponsorLogos.RIT];
   const logos = [];
   if (sponsor.includes('UM-Dearborn')) logos.push(sponsorLogos.UMD);
   if (sponsor.includes('UM-Flint')) logos.push(sponsorLogos.UMF);
+  if (sponsor.includes('AI Institutes at Michigan')) logos.push(sponsorLogos.AIIM);
   if (logos.length) return logos;
   return sponsorLogos[sponsor] ? [sponsorLogos[sponsor]] : [];
 };
